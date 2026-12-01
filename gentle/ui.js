@@ -1,7 +1,7 @@
 /* Gentle Strength: a 12 week neck and back program inside Lumen.
    State lives on DATA.gentleStrength and saves through saveData(). */
 (function(){
-  const GS_IMG = {n1:1,n5:1,n10:1,b1:1,b3:1,b4:1,b5:1,b6:1,b7:1,b8:1,b9:1,b10:1,b13:1,b16:1,b17:1,b18:1,cover:1,walk:1,phase1:1,phase2:1,phase3:1};
+  const GS_IMG = {n1:1,n2:1,n3:1,n4:1,n5:1,n6:1,n7:1,n8:1,n9:1,n10:1,b1:1,b2:1,b3:1,b4:1,b5:1,b6:1,b7:1,b8:1,b9:1,b10:1,b11:1,b12:1,b13:1,b14:1,b15:1,b16:1,b17:1,b18:1,cover:1,walk:1,phase1:1,phase2:1,phase3:1};
   const GS_HOLDS = {n1:3,n2:5,n3:3,n4:1,b1:3,b2:5,b3:3,b4:20,b5:60,b6:2,n5:5,n6:3,n7:30,b8:5,b9:1,b10:20,b11:30,b12:20,b14:2,b16:8,b17:8,b18:10,n10:2};
   const GS_TARGETS = {n1:5,n2:6,n3:8,n4:5,b1:8,b2:8,b3:8,b4:2,b5:1,b6:6,n5:5,n6:6,n7:1,n8:6,b7:5,b8:4,b9:8,b10:2,b11:2,b12:2,b13:8,b14:5,n9:10,b15:10,n10:5};
   const GS_SIDES = {b3:1,b4:1,b7:1,b8:1,b9:1,b10:1,b11:1,b12:1};

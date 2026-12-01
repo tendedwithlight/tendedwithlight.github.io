@@ -164,7 +164,11 @@
     return Math.floor(s/60) + ":" + String(s%60).padStart(2,"0");
   }
   function buzzDone(long){
-    try{ if(navigator.vibrate) navigator.vibrate(long ? [80,50,80] : 20); }catch(e){}
+    try{
+      if(!navigator.vibrate) return;
+      if(navigator.userActivation && !navigator.userActivation.hasBeenActive) return;
+      navigator.vibrate(long ? [80,50,80] : 20);
+    }catch(e){}
   }
   function pauseTimer(){
     if(gsTimer){ clearInterval(gsTimer); gsTimer = null; }
@@ -297,7 +301,7 @@
             <h3 style="margin:4px 0 6px">${esc(g.maintenance ? "Keep what feels kind" : p.name)}</h3>
             <p class="sub" style="margin:0">${esc(r.tag || "Today's practice")} · about ${esc(p.daily_routine_min || "10 to 15")} minutes</p>
           </div>
-          ${art("phase"+g.phase, p.name)}
+          ${art("phase"+g.phase, p.name, true)}
         </div>
         <div class="card tint">
           <div class="gs-spread"><strong>Your 12 weeks</strong><span class="sub" id="gsWeekLabel">Week ${w} of 12</span></div>
@@ -312,7 +316,7 @@
         ${g.phase===1 ? `<div class="card tint"><h3>A small reset through the day</h3><p class="sub">Seated chin tucks can be a gentle break while you sit. They are not part of the timed practice.</p>
           <button type="button" class="gs-row" data-gs="open" data-arg="n4"><span class="gs-row-art">${art("n4","Seated chin tuck")}</span><span><b>Seated chin tuck</b><small>neck · a few easy reps</small></span></button></div>` : ""}
         <div class="card tint gs-hero">
-          ${art("walk","A short walk")}
+          ${art("walk","A short walk", true)}
           <div><h3>A little fresh air</h3><p class="sub">A short daily walk belongs with this program. Start with 5 to 10 minutes, and add a minute or two a week only if your body stays calm the next day.</p></div>
         </div>
         ${g.reduced && !g.locked ? `<div class="gs-note y"><strong>Gentler dose today.</strong><p>Use about half the usual holds or reps. Stay with what feels easy.</p></div>` : ""}
@@ -351,7 +355,7 @@
       <button type="button" class="btn ghost gs-go" data-gs="skip-back">Back to the movement</button></div>` : "";
     return `<div id="gsSession">
       <div class="gs-spread">
-        <button type="button" class="btn ghost tiny" data-gs="pause">Pause</button>
+        <button type="button" class="btn ghost tiny gs-tap" data-gs="pause">Pause</button>
         <div class="eyebrow">Movement ${d.index+1} of ${total}</div>
         <span></span>
       </div>
@@ -460,7 +464,7 @@
   function viewMove(m){
     const vids = videosFor(m);
     return `${nav()}
-      <button type="button" class="btn ghost tiny" data-gs="nav" data-arg="library">‹ Library</button>
+      <button type="button" class="btn ghost tiny gs-tap" data-gs="nav" data-arg="library">‹ Library</button>
       <div id="gsMove">
         <div class="eyebrow">${esc(m.area)} · phase ${m.phase}</div>
         <h2 class="gs-title">${esc(short(m))}</h2>
@@ -508,9 +512,9 @@
         </div>
         <div class="card tint">
           <div class="gs-spread">
-            <button type="button" class="btn ghost tiny" data-gs="month" data-arg="-1" aria-label="Previous month">‹</button>
+            <button type="button" class="btn ghost tiny gs-tap" data-gs="month" data-arg="-1" aria-label="Previous month">‹</button>
             <strong>${esc(first.toLocaleDateString(undefined,{month:"long", year:"numeric"}))}</strong>
-            <button type="button" class="btn ghost tiny" data-gs="month" data-arg="1" aria-label="Next month">›</button>
+            <button type="button" class="btn ghost tiny gs-tap" data-gs="month" data-arg="1" aria-label="Next month">›</button>
           </div>
           <div class="gs-cal" id="gsCal">${["S","M","T","W","T","F","S"].map(x=>`<span class="gs-dow">${x}</span>`).join("")}${cells}</div>
         </div>

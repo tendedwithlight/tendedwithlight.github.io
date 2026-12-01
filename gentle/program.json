@@ -1,0 +1,1018 @@
+{
+  "title": "Neck and Back Rehab Protocol (home PT style)",
+  "phases": [
+    {
+      "phase": 1,
+      "weeks": "1 to 3",
+      "name": "Calm and connect",
+      "goal": "Find movements that do not hurt, learn the deep neck and trunk muscles, and keep every position fully supported. No strengthening yet.",
+      "daily_routine_min": "10 to 12",
+      "routine": [
+        "n1",
+        "n2",
+        "n3",
+        "b1",
+        "b2",
+        "b3",
+        "b6",
+        "b4 or b5 (see only_if)"
+      ],
+      "extra_through_day": [
+        "n4 several times a day"
+      ],
+      "progress_when": "All phase 1 moves feel easy, pain stays at 3/10 or less during and returns to baseline within an hour, and you are not worse the next morning for 5 or more days in a row."
+    },
+    {
+      "phase": 2,
+      "weeks": "4 to 7",
+      "name": "Build control",
+      "goal": "Add gentle strength and mobility. Rotate two shorter routines, A and B, on different days to keep each session near 12 to 15 minutes.",
+      "daily_routine_min": "12 to 15",
+      "routine_A": [
+        "n6",
+        "n5",
+        "n8",
+        "b7",
+        "b8",
+        "b9"
+      ],
+      "routine_B": [
+        "n3",
+        "n7",
+        "b13",
+        "b10",
+        "b11",
+        "b12"
+      ],
+      "optional_if_cleared": [
+        "b14 prone press-up (directional preference only)",
+        "n9 median nerve glide (arm symptoms only)",
+        "b15 sciatic nerve glide (leg symptoms only)"
+      ],
+      "progress_when": "A and B are comfortable and you are not worse the next day on 5 of 7 days."
+    },
+    {
+      "phase": 3,
+      "weeks": "8 to 12",
+      "name": "Endurance",
+      "goal": "Build endurance in the neck and trunk with the McGill Big 3 (curl-up, side plank, bird dog) and shoulder blade work. Keep one phase 2 mobility routine on alternate days.",
+      "daily_routine_min": "12 to 15",
+      "routine": [
+        "b16",
+        "b17",
+        "b18",
+        "n10 or n8",
+        "b6",
+        "n3"
+      ],
+      "maintenance": "After week 12: 2 to 3 strength days a week, mobility most days, and a daily walk.",
+      "progress_when": "Every move is comfortable and you can do the routine without a flare for 2 weeks."
+    }
+  ],
+  "movements": [
+    {
+      "id": "n1",
+      "name": "Supine chin tuck (cervical retraction, lying)",
+      "area": "neck",
+      "phase": 1,
+      "purpose": "Gently retrains the deep neck muscles and eases neck stiffness with the head fully supported, so the neck does not have to hold its own weight.",
+      "setup": "Lie on your back with knees bent. Rest your head on a thin pillow or folded towel so your chin is level, not pointing up or down.",
+      "steps": [
+        "Relax your jaw and shoulders.",
+        "Gently draw your chin straight back, as if making a double chin. Do not lift your head off the pillow and do not tilt it down.",
+        "Use about 30 percent effort. You should feel the back of the neck lengthen.",
+        "Hold 3 to 5 seconds, then release fully."
+      ],
+      "dose": "5 to 8 reps, 2 to 3 times a day. Hold 3 to 5 seconds.",
+      "feel": "A mild stretch or gentle work at the back of the neck and under the skull. No sharp pain, no arm symptoms.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Make the movement smaller, hold 1 to 2 seconds, or do 3 reps only.",
+      "harder": "Move on to the supine deep neck flexor nod (n2), then the quadruped chin tuck (n6).",
+      "video_url": "https://www.youtube.com/watch?v=5eQWt2gDrmo&t=478s",
+      "video_title": "Fibromyalgia & Chronic Pain Relief - Lying Down",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Frames show her lying down.",
+      "oembed_http_status": 200,
+      "video_start_seconds": 478,
+      "video_note": "Dr. Jo does the supine chin tuck at 7:58 in a lying-down routine. She holds 3 to 5 seconds and says you do not need to push hard.",
+      "alt_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=oinuIh47Www",
+          "video_title": "Improve Neck Mobility: Supine Chin Tucks Exercise",
+          "video_channel": "The Doctors of Physical Therapy",
+          "demonstrator_female": "unverified",
+          "demonstrator_basis": "Thumbnail shows a woman; no name or text confirmation.",
+          "oembed_http_status": 200
+        }
+      ],
+      "protocol_source": "Dr. Jo (transcript); NASS Cervical Exercise (supine retraction 8-10 reps); Aurora Health cervical home program (supine, sitting, four-point chin tucks)"
+    },
+    {
+      "id": "n2",
+      "name": "Supine deep neck flexor nod (upper cervical nod)",
+      "area": "neck",
+      "phase": 1,
+      "purpose": "Targets the deep neck flexor muscles that support the neck. Weakness in these is a key finding in chronic neck pain and this is the standard first exercise in neck rehab.",
+      "setup": "Lie on your back, knees bent, head on a thin towel. Place a small rolled towel or your fingertips lightly under the base of the skull if it helps you feel the movement.",
+      "steps": [
+        "Think of nodding 'yes' with the top of the neck only, as if your face is saying a slow yes.",
+        "The back of the head should slide slightly toward the top of the head. The head does not lift.",
+        "Keep your jaw loose and tongue resting on the roof of the mouth. Do not squeeze the front of the neck muscles hard.",
+        "Hold 5 to 10 seconds with calm breathing."
+      ],
+      "dose": "6 to 10 reps with 5 to 10 second holds, once or twice a day. Build the hold slowly.",
+      "feel": "Very light effort under the chin and skull. If the big neck muscles at the front of the neck bulge or tense, you are pushing too hard.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Hold 3 seconds, fewer reps, or stay with the supine chin tuck (n1).",
+      "harder": "Add a tiny head lift of about 1 cm while holding the nod (only if the nod is clean and pain free), or use the quadruped version (n6).",
+      "video_url": "https://www.youtube.com/watch?v=Yom0comfrKU",
+      "video_title": "How to do a Supine Deep Neck Flexor Upper Cervical Nod - Posture and Strength - Wellen",
+      "video_channel": "Wellen",
+      "demonstrator_female": "unverified",
+      "demonstrator_basis": "Thumbnail shows a woman; no name or text confirmation.",
+      "oembed_http_status": 200,
+      "video_note": "Clear demonstration of the cranio-cervical nod.",
+      "protocol_source": "HSS cervical rehab guidelines (craniocervical flexion progression); Blomgren deep neck flexor review; JOSPT neck pain guideline 2017"
+    },
+    {
+      "id": "n3",
+      "name": "Scapular setting (shoulder blade squeeze)",
+      "area": "neck",
+      "phase": 1,
+      "purpose": "Wakes up the muscles between and below the shoulder blades so the neck does not have to do their job. Low load and easy to do all day.",
+      "setup": "Sit tall in a chair or stand with arms relaxed at your sides.",
+      "steps": [
+        "Gently draw both shoulder blades back and slightly down, as if sliding them into your back pockets.",
+        "Do not shrug and do not arch the low back.",
+        "Hold 3 to 5 seconds, then relax fully."
+      ],
+      "dose": "8 to 10 reps, 2 to 3 times a day. Hold 3 to 5 seconds.",
+      "feel": "Mild work between the shoulder blades. The neck stays soft.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Do it lying on your back or reclined with the arms resting.",
+      "harder": "Do it with a light resistance band in both hands (n8 wall angel is the next step).",
+      "video_url": "https://www.youtube.com/watch?v=ouRhQE2iOI8",
+      "video_title": "Shoulder Squeezes - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Back view only.",
+      "oembed_http_status": 200,
+      "video_note": "Short clip from the back view.",
+      "protocol_source": "Dr. Jo; HSS cervical rehab guidelines; standard PT home programs"
+    },
+    {
+      "id": "n4",
+      "name": "Seated chin tuck (posture break)",
+      "area": "neck",
+      "phase": 1,
+      "purpose": "Brings the head back over the shoulders. A gentle reset for stiff neck and forward head posture. Use it as a break, not a workout.",
+      "setup": "Sit tall with your back supported, eyes level.",
+      "steps": [
+        "Look straight ahead.",
+        "Slide your head straight back, keeping your eyes and chin level.",
+        "Hold 1 to 3 seconds, then let go."
+      ],
+      "dose": "5 to 8 reps. A few times a day, mainly during sitting or screen time.",
+      "feel": "A light stretch at the back of the neck. Not pain.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Do the supine version (n1) instead, or hold only 1 second.",
+      "harder": "Hold 5 seconds, or do the quadruped version (n6).",
+      "video_url": "https://www.youtube.com/watch?v=7rnlAVhAK-8",
+      "video_title": "Chin Tucks Sitting - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter.",
+      "oembed_http_status": 200,
+      "video_note": "Short clip of the seated chin tuck.",
+      "protocol_source": "NASS Cervical Exercise (seated retraction, 1 to 2 second holds, 3 to 4 sessions a day); Dr. Jo"
+    },
+    {
+      "id": "b1",
+      "name": "Pelvic tilt (posterior, lying)",
+      "area": "back",
+      "phase": 1,
+      "purpose": "Teaches gentle control of the low back and deep abdominal wall with almost no load. Often the first exercise a PT gives for chronic low back pain.",
+      "setup": "Lie on your back, knees bent, feet flat, hip width apart, arms at your sides.",
+      "steps": [
+        "Breathe out and gently flatten your low back toward the floor by tightening your lower belly.",
+        "Your tailbone tips up a little. Do not push with the legs and do not squeeze the buttocks hard.",
+        "Hold 3 to 5 seconds, then relax to neutral."
+      ],
+      "dose": "8 to 10 reps, 1 to 2 times a day. Hold 3 to 5 seconds.",
+      "feel": "A light tightening in the lower belly and a gentle stretch in the low back.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Make it smaller or hold 2 seconds. Try the same movement with hands on your hips to feel it.",
+      "harder": "Hold 10 seconds with normal breathing, then add the transversus bracing (b2) and dead bug (b7).",
+      "video_url": "https://www.youtube.com/watch?v=EmZrb2PT704&t=51s",
+      "video_title": "Relieve Lower Back Pain With Simple Core Exercises",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Frames at start, middle and end show her presenting.",
+      "oembed_http_status": 200,
+      "video_start_seconds": 51,
+      "video_note": "Dr. Jo shows the pelvic tilt from 0:51. The same video covers dead bug (2:03), bridge (2:56) and bird dog (7:50).",
+      "alt_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=xbyk3ebdwRI",
+          "video_title": "Pelvic tilts",
+          "video_channel": "NHS inform",
+          "demonstrator_female": "unverified",
+          "demonstrator_basis": "NHS inform title card; presenter not seen in thumbnail.",
+          "oembed_http_status": 200
+        }
+      ],
+      "protocol_source": "Dr. Jo; Dynamic Health NHS back pain page; NHS inform exercises for back pain"
+    },
+    {
+      "id": "b2",
+      "name": "Transversus abdominis bracing (drawing in)",
+      "area": "back",
+      "phase": 1,
+      "purpose": "Trains the deep corset muscle of the trunk to switch on before you move. This is the heart of stabilization rehab and the starting position for all later core work.",
+      "setup": "Lie on your back, knees bent, feet flat. Rest your fingers just inside your hip bones.",
+      "steps": [
+        "Breathe in, then out. As you breathe out, gently draw the lower belly in, as if zipping up a tight pair of jeans.",
+        "You should feel a slight tension under your fingers. Keep the ribs, back and pelvis still. Do not hold your breath.",
+        "Hold 5 to 10 seconds while breathing normally, then relax."
+      ],
+      "dose": "8 to 10 reps, once or twice a day. Hold 5 to 10 seconds.",
+      "feel": "A very gentle tightening low in the belly. About 20 to 30 percent effort.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Hold 3 seconds. Stay with pelvic tilts (b1) until you can feel the brace.",
+      "harder": "Do it while slowly letting one knee fall out and back (hook-lying fall-out), then dead bug (b7).",
+      "video_url": "https://www.youtube.com/watch?v=Ielt7Mj-F_I",
+      "video_title": "Transverse abdominis activation",
+      "video_channel": "Canadian Chiropractic Guideline Initiative (CCGI)",
+      "demonstrator_female": "unverified",
+      "demonstrator_basis": "Thumbnail shows a woman clinician and a woman patient; no name confirmed.",
+      "oembed_http_status": 200,
+      "video_note": "Clinician coaches a patient on drawing in the transversus abdominis.",
+      "protocol_source": "UCSF McKenzie back program (find pelvic neutral, draw belly button in); Smith 2014 stabilisation meta-analysis (cited in AFP 2018)"
+    },
+    {
+      "id": "b3",
+      "name": "Knee rolls (lumbar rotation, lying)",
+      "area": "back",
+      "phase": 1,
+      "purpose": "Gentle mobility for a stiff low back, with the neck fully supported. Common in NHS, HSS and Dr. Jo home programs.",
+      "setup": "Lie on your back, knees bent, feet together or hip width, arms out to the sides.",
+      "steps": [
+        "Tighten your lower belly lightly.",
+        "Slowly let both knees fall a short way to one side, keeping both shoulders on the floor.",
+        "Hold 3 to 5 seconds, return to the middle, then go the other way."
+      ],
+      "dose": "8 to 10 reps each side, once or twice a day. Small range is fine.",
+      "feel": "A light pull in the low back or hips. No pinch, no leg symptoms.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Only roll the knees a few inches, or place a pillow between the knees and under the thighs.",
+      "harder": "Hold 20 to 30 seconds each side as a stretch.",
+      "video_url": "https://www.youtube.com/watch?v=0RmGdDluCp8&t=254s",
+      "video_title": "10 Best Back Pain Relief Exercises & Stretches (Basic) - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Thumbnail and frames show her.",
+      "oembed_http_status": 200,
+      "video_start_seconds": 254,
+      "video_note": "Dr. Jo supine trunk rotation at 4:14 in a ten-exercise routine.",
+      "alt_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=QxsmVexWs_4",
+          "video_title": "Knee rolls",
+          "video_channel": "NHS inform",
+          "demonstrator_female": "unverified",
+          "demonstrator_basis": "NHS inform title card; presenter not seen in thumbnail.",
+          "oembed_http_status": 200
+        }
+      ],
+      "protocol_source": "HSS Lumbar Mobility; NHS inform knee rolls; Dr. Jo"
+    },
+    {
+      "id": "b4",
+      "name": "Single knee to chest (Williams flexion)",
+      "area": "back",
+      "phase": 1,
+      "purpose": "Gently opens the back of the lumbar spine and relaxes the hip flexors and low back muscles. Helpful for many people with stenosis-type pain or stiffness.",
+      "setup": "Lie on your back, both knees bent.",
+      "steps": [
+        "Tighten your lower belly lightly.",
+        "Clasp behind one thigh, not the shin, and bring that knee toward the chest until a gentle stretch is felt.",
+        "Hold 20 to 30 seconds, breathing slowly, then switch."
+      ],
+      "dose": "2 to 3 reps each side, 1 to 2 times a day. Hold 20 to 30 seconds.",
+      "feel": "A mild stretch in the low back or buttock. It should feel relieving.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning. If the move reliably makes pain worse or makes leg symptoms stronger, it is probably the wrong direction for her. Drop it and ask a PT.",
+      "easier": "Hold 10 seconds or bring the knee only part way.",
+      "harder": "Do both knees to chest, or add the lumbar mobility (b3).",
+      "video_url": "https://www.youtube.com/watch?v=Yd9wY25koVk",
+      "video_title": "Single Knee to Chest - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Short clip shows a woman in a pink top.",
+      "oembed_http_status": 200,
+      "video_note": "Short clip of single knee to chest.",
+      "alt_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=0RmGdDluCp8&t=194s",
+          "video_title": "10 Best Back Pain Relief Exercises & Stretches (Basic) - Ask Doctor Jo",
+          "video_channel": "AskDoctorJo",
+          "demonstrator_female": true,
+          "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Thumbnail and frames show her.",
+          "video_start_seconds": 194,
+          "video_note": "Dr. Jo single knee to chest at 3:14 in the ten-exercise routine.",
+          "oembed_http_status": 200
+        }
+      ],
+      "only_if": "Use only if bending forward or hugging the knees feels better or neutral. Skip if forward bending, long sitting or this move makes your pain or leg symptoms worse (see when_not_to_use).",
+      "protocol_source": "HSS Stretches and Exercises for Lower Back Pain (Single Knee to Chest, 30 seconds); Dr. Jo"
+    },
+    {
+      "id": "b5",
+      "name": "Prone lying (resting on the stomach, McKenzie step 1 and 2)",
+      "area": "back",
+      "phase": 1,
+      "purpose": "A passive extension position used in McKenzie-style programs to see whether lying on the stomach eases back or leg symptoms. It takes no effort.",
+      "setup": "Lie face down on a firm bed or mat. Arms by your sides or under your forehead. Place a pillow under the hips or chest if lying flat is uncomfortable. Turn your head to the side or rest the forehead on your hands or a folded towel to keep the neck neutral.",
+      "steps": [
+        "Relax and breathe slowly.",
+        "Let the low back sink. Do not push up.",
+        "Start with 1 minute, then build toward 5 minutes."
+      ],
+      "dose": "1 to 5 minutes, 1 to 2 times a day. Build slowly.",
+      "feel": "Relaxed. Pain in the low back may ease. If leg symptoms move up toward the back or buttock, that is a good sign.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning. Also stop if lying on the stomach strains the neck, which is a common problem. Try the pillow or side-turned head first.",
+      "easier": "Use a pillow under the stomach or hips and only 1 minute.",
+      "harder": "Progress to prone on elbows (30 seconds x 10) and then the press-up (b14) only if it is calming.",
+      "video_url": "https://www.youtube.com/watch?v=DLdn5XyRAQQ",
+      "video_title": "Prone Props - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Short clip shows a woman in a pink top.",
+      "oembed_http_status": 200,
+      "video_note": "Dr. Jo prone props (on forearms). For flat prone lying, skip the forearm lift.",
+      "only_if": "Use only if lying on the stomach is comfortable and does not strain the neck. Not for people whose leg pain or numbness gets worse in this position, and not if pain is clearly worse with extension (see when_not_to_use).",
+      "protocol_source": "UCSF McKenzie Back Program (step 1: lying on stomach 5 min, step 2: on pillow, step 3: on elbows)"
+    },
+    {
+      "id": "b6",
+      "name": "Basic glute bridge",
+      "area": "back",
+      "phase": 1,
+      "purpose": "Builds the glutes and trunk support with the neck resting on the floor. Strong glutes take load off the lower back.",
+      "setup": "Lie on your back, knees bent, feet flat and hip width apart, arms at your sides, head resting on a thin pillow.",
+      "steps": [
+        "Do a gentle pelvic tilt first (b1).",
+        "Press through your heels and roll up one bone at a time until shoulders, hips and knees are in a line. Do not arch the back.",
+        "Pause 2 to 3 seconds, then roll down slowly."
+      ],
+      "dose": "6 to 10 reps, once a day. Build to 15.",
+      "feel": "Work in the buttocks and back of the thighs. Not in the low back or neck.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning. Also stop if the neck tenses or hurts.",
+      "easier": "Lift only a few inches, or hold 1 second.",
+      "harder": "Hold 5 seconds at the top, add a resistance band around the knees, or progress to single-leg (phase 3).",
+      "video_url": "https://www.youtube.com/watch?v=EmZrb2PT704&t=176s",
+      "video_title": "Relieve Lower Back Pain With Simple Core Exercises",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Frames at start, middle and end show her presenting.",
+      "oembed_http_status": 200,
+      "video_start_seconds": 176,
+      "video_note": "Dr. Jo bridge at 2:56. Her cue: roll up, not too arched or sagging.",
+      "protocol_source": "Dr. Jo; Cleveland Clinic glute bridges; UCSF McKenzie back program (double-leg bridge hold 5 sec)"
+    },
+    {
+      "id": "n5",
+      "name": "Isometric neck holds in four directions",
+      "area": "neck",
+      "phase": 2,
+      "purpose": "Builds neck strength without moving the neck. Standard step after chin tucks.",
+      "setup": "Sit tall in a firm chair, head neutral, eyes level.",
+      "steps": [
+        "Place the palm of one hand on your forehead, then press your head gently into your hand while the hand does not let the head move. Press at about 30 to 40 percent effort. Hold 5 to 6 seconds, then relax.",
+        "Repeat with the hand on the back of the head (extension), on the side of the head above the ear (side bend, both sides), and on the side of the head by the temple and cheek (rotation, both sides).",
+        "Breathe normally. Do not clench the jaw."
+      ],
+      "dose": "5 reps each direction, hold 5 to 6 seconds. Work up to 8 to 12 reps. Once a day to start.",
+      "feel": "Mild work in the neck and no movement. It should feel like a light push, not a strain.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Press at 10 to 20 percent, hold 3 seconds, or do forward and backward only.",
+      "harder": "Longer 10 second holds, 8 to 12 reps, or two sets.",
+      "video_url": "https://www.youtube.com/watch?v=4rK-m6GvNCk",
+      "video_title": "Isometric Cervical Flexion for Neck Strengthening - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter.",
+      "oembed_http_status": 200,
+      "video_note": "Isometric flexion (forehead). The other three directions are listed in extra_videos.",
+      "extra_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=iCiOE7pKVRk",
+          "video_title": "Isometric Cervical Extension - Ask Doctor Jo",
+          "video_channel": "AskDoctorJo",
+          "demonstrator_female": true,
+          "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter.",
+          "video_note": "Isometric extension",
+          "oembed_http_status": 200
+        },
+        {
+          "video_url": "https://www.youtube.com/watch?v=tbNtU66KzmE",
+          "video_title": "Isometric Cervical Rotation for Neck Pain - Ask Doctor Jo",
+          "video_channel": "AskDoctorJo",
+          "demonstrator_female": true,
+          "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter.",
+          "video_note": "Isometric rotation",
+          "oembed_http_status": 200
+        },
+        {
+          "video_url": "https://www.youtube.com/watch?v=3Owy1hurobA",
+          "video_title": "Isometric neck side flexion",
+          "video_channel": "Rehab My Patient",
+          "demonstrator_female": "unverified",
+          "demonstrator_basis": "Thumbnail shows a woman on a plain background; channel is a PT software company, no name.",
+          "video_note": "Isometric side flexion",
+          "oembed_http_status": 200
+        },
+        {
+          "video_url": "https://www.youtube.com/watch?v=Us-zefb-FF4",
+          "video_title": "Lateral Flexion Isometric Exercise",
+          "video_channel": "Merivale Chiropractic and Massage Clinic",
+          "demonstrator_female": "unverified",
+          "demonstrator_basis": "Thumbnail shows a woman in a chiropractic clinic; no name confirmed.",
+          "video_note": "Isometric lateral flexion (alternate)",
+          "oembed_http_status": 200
+        }
+      ],
+      "protocol_source": "Kaiser Permanente neck exercises (hold about 6 seconds, 8 to 12 reps); NASS (10 second holds x 3); Dr. Jo (30 to 40 percent effort)"
+    },
+    {
+      "id": "n6",
+      "name": "Quadruped chin tuck",
+      "area": "neck",
+      "phase": 2,
+      "purpose": "A slightly harder chin tuck against gravity with the trunk supported, still gentle.",
+      "setup": "On hands and knees, hands under shoulders, knees under hips, back flat, neck long and in line with the spine.",
+      "steps": [
+        "Keep your head in line with your spine and look at the floor slightly ahead.",
+        "Gently draw your chin and head back so the back of the neck lengthens. Do not drop or lift the head.",
+        "Hold 3 to 5 seconds and return."
+      ],
+      "dose": "6 to 10 reps, once a day. Hold 3 to 5 seconds.",
+      "feel": "Light work at the back of the neck and between the shoulder blades.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning. Also stop if the wrists or knees hurt. Use a folded towel under the knees or lean over a bed or couch with hands on it.",
+      "easier": "Do it leaning with hands on a counter or table, or return to seated or supine tucks.",
+      "harder": "Add a 5 to 10 second hold, or practice the nod from n2 in this position.",
+      "video_url": "https://www.youtube.com/watch?v=GyHqZQACxBI",
+      "video_title": "Chin Tuck Practice & Strengthening in Quadruped Position - hands and knees",
+      "video_channel": "Body Better Physical Therapy",
+      "demonstrator_female": "unverified",
+      "demonstrator_basis": "Thumbnail shows a woman; channel is Body Better PT; no name confirmed.",
+      "oembed_http_status": 200,
+      "video_note": "Quadruped chin tuck.",
+      "protocol_source": "Aurora Health cervical home program (four-point chin tuck); HSS cervical rehab guidelines"
+    },
+    {
+      "id": "n7",
+      "name": "Thoracic extension over a towel roll",
+      "area": "neck",
+      "phase": 2,
+      "purpose": "Mobilizes the stiff mid back so the neck does not have to bend to make up for it. Common in neck PT programs.",
+      "setup": "Lie on your back on a firm floor, knees bent. Place a rolled towel crosswise under the middle of the back at about bra-strap level. Keep the head supported with a thin pillow so the neck is neutral. Support the head with your hands if needed.",
+      "steps": [
+        "Relax your arms and let the upper back drape gently over the roll.",
+        "Breathe slowly in and out for 20 to 30 seconds. Do not force the chest up or lift the chin.",
+        "Roll off to the side and rest."
+      ],
+      "dose": "30 to 60 seconds, 1 to 2 times a day. Move the towel one hand-width up or down for variety.",
+      "feel": "A mild opening stretch through the mid back. It should feel good.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning. Also stop if the low back arches or hurts.",
+      "easier": "Do the seated thoracic extension on a chair back (see alt video) with hands behind the head or arms crossed.",
+      "harder": "Lie on a foam roller, 5 to 10 slow breaths at each level.",
+      "video_url": "https://www.youtube.com/watch?v=4TAdFE6VbVE",
+      "video_title": "Thoracic Extension with Towel Roll",
+      "video_channel": "Catalyst Physical Therapy",
+      "demonstrator_female": "unverified",
+      "demonstrator_basis": "Thumbnail shows a woman; channel is Catalyst PT; no name confirmed.",
+      "oembed_http_status": 200,
+      "video_note": "Thoracic extension over a towel roll.",
+      "alt_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=kCoTeRB8c-g",
+          "video_title": "Seated Thoracic Extension - Ask Doctor Jo",
+          "video_channel": "AskDoctorJo",
+          "demonstrator_female": true,
+          "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter.",
+          "video_note": "Dr. Jo seated thoracic extension (easier)",
+          "oembed_http_status": 200
+        }
+      ],
+      "protocol_source": "HSS; Catalyst PT; standard PT neck program"
+    },
+    {
+      "id": "n8",
+      "name": "Wall angel (wall slide) for shoulder blades",
+      "area": "neck",
+      "phase": 2,
+      "purpose": "Trains the lower and middle shoulder blade muscles with the trunk supported against a wall. A kinder alternative to lying face down for a neck that dislikes it.",
+      "setup": "Stand with your back, hips and head against a wall, feet 6 to 8 inches out, knees soft. Gently tuck the chin to keep the back of the head on the wall without pressing hard.",
+      "steps": [
+        "Raise your arms to the side like a goalpost, elbows and wrists against the wall if you can.",
+        "Slide the arms slowly up and down only as far as you can keep the back and arms touching the wall.",
+        "Move slowly for 3 seconds up and 3 seconds down."
+      ],
+      "dose": "6 to 10 reps, once a day.",
+      "feel": "Mild work between and below the shoulder blades. No pinch in the front of the shoulders and no neck strain.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning. Also stop if the shoulders pinch or the hands tingle.",
+      "easier": "Do it with your arms lower in a smaller range, or lean away slightly from the wall.",
+      "harder": "Hold the top for 5 seconds, or progress to prone I-T-W-Y (n10, phase 3).",
+      "video_url": "https://www.youtube.com/watch?v=Kl-2BPBgpgo",
+      "video_title": "Functional Fridays - Wall Angels Exercise",
+      "video_channel": "Physio Logic NYC",
+      "demonstrator_female": "unverified",
+      "demonstrator_basis": "Thumbnail shows a woman presenter; channel is Physio Logic NYC; no name confirmed.",
+      "oembed_http_status": 200,
+      "video_note": "Wall angels.",
+      "protocol_source": "Standard PT scapular program; HSS cervical rehab (I, T, Y series)"
+    },
+    {
+      "id": "b7",
+      "name": "Dead bug (leg lowering with brace)",
+      "area": "back",
+      "phase": 2,
+      "purpose": "Teaches the trunk to stay still while the legs move. A core control exercise used in nearly every back rehab progression.",
+      "setup": "Lie on your back with a pelvic tilt and light brace (b1 and b2). Knees up over hips, shins parallel to the floor.",
+      "steps": [
+        "Keep the back gently pressed to the floor.",
+        "Slowly lower one foot to tap the floor, then bring it back. Alternate sides.",
+        "If the back arches, stop and reset."
+      ],
+      "dose": "5 to 8 reps each side, once a day.",
+      "feel": "Gentle work in the lower belly. The low back should not feel strained.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Keep the feet on the floor and slide one heel out a short way, or lift only one leg at a time.",
+      "harder": "Add the opposite arm reaching overhead.",
+      "video_url": "https://www.youtube.com/watch?v=EmZrb2PT704&t=123s",
+      "video_title": "Relieve Lower Back Pain With Simple Core Exercises",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Frames at start, middle and end show her presenting.",
+      "oembed_http_status": 200,
+      "video_start_seconds": 123,
+      "video_note": "Dr. Jo dead bug at 2:03. She says to keep the pelvic tilt throughout.",
+      "protocol_source": "Dr. Jo; McGill-style trunk stability work"
+    },
+    {
+      "id": "b8",
+      "name": "Bird dog (quadruped opposite arm and leg)",
+      "area": "back",
+      "phase": 2,
+      "purpose": "Builds spine stability and hip strength with the spine neutral. A core part of PT stabilization and the McGill Big 3.",
+      "setup": "On hands and knees, hands under shoulders, knees under hips, spine neutral, head in line with the spine. Brace lightly (b2).",
+      "steps": [
+        "Slide one leg straight back along the floor first, then lift to hip height.",
+        "When steady, reach the opposite arm forward to shoulder height.",
+        "Hold 5 to 10 seconds with the back still, then return slowly."
+      ],
+      "dose": "4 to 6 reps each side, once a day. Hold 5 to 10 seconds.",
+      "feel": "Trunk and hip work. The back should not sag or twist.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning. Also stop if the wrists or knees hurt.",
+      "easier": "Leg only, or arm only. Use a pad under the knees.",
+      "harder": "10 second holds, then the reverse pyramid 5-3-1 or 8-6-4 (phase 3).",
+      "video_url": "https://www.youtube.com/watch?v=kNH_caIpB5w",
+      "video_title": "Quadruped Opposite Arm Leg Extension - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Short clip shows a woman in a pink top.",
+      "oembed_http_status": 200,
+      "video_note": "Quadruped opposite arm and leg lift.",
+      "alt_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=EmZrb2PT704&t=470s",
+          "video_title": "Relieve Lower Back Pain With Simple Core Exercises",
+          "video_channel": "AskDoctorJo",
+          "demonstrator_female": true,
+          "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Frames at start, middle and end show her presenting.",
+          "video_start_seconds": 470,
+          "video_note": "Dr. Jo bird dog at 7:50",
+          "oembed_http_status": 200
+        }
+      ],
+      "protocol_source": "McGill Big 3 (Harvard Health, ACE); UCSF quadruped core exercise; Dr. Jo"
+    },
+    {
+      "id": "b9",
+      "name": "Clamshell (side-lying hip strength)",
+      "area": "hips",
+      "phase": 2,
+      "purpose": "Strengthens the outer hip muscles that steady the pelvis, with the neck supported. Weak hips are linked to back pain and poor control.",
+      "setup": "Lie on your side, knees bent, hips stacked, head on a pillow so the neck is level. Lightly brace the lower belly.",
+      "steps": [
+        "Keep the feet together.",
+        "Slowly open the top knee like a clamshell without rolling the pelvis back.",
+        "Pause 1 to 2 seconds, then lower."
+      ],
+      "dose": "8 to 12 reps each side, once a day.",
+      "feel": "Burn or work in the side of the buttock. No back pain.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Smaller range, or do it while lying with your back against a wall to prevent rolling.",
+      "harder": "Add a light band above the knees or hold 3 seconds at the top.",
+      "video_url": "https://www.youtube.com/watch?v=K9qytmsQVu0",
+      "video_title": "Hip Exercise | Improve your clamshell with Dr. Kasia",
+      "video_channel": "Focus Physical Therapy",
+      "demonstrator_female": true,
+      "demonstrator_basis": "Title names 'Dr. Kasia' (Focus Physical Therapy); thumbnail shows a woman.",
+      "oembed_http_status": 200,
+      "video_note": "Hip clamshell coaching.",
+      "alt_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=O2KPabIoPPk",
+          "video_title": "Clamshell in Sidelying Exercise for the Hips - Ask Doctor Jo",
+          "video_channel": "AskDoctorJo",
+          "demonstrator_female": "unverified",
+          "demonstrator_basis": "Dr. Jo channel short clip; presenter's face not visible, may be Dr. Jo or her partner. Use as backup only.",
+          "video_note": "Dr. Jo clamshell short clip. Backup only: presenter's face is not visible, so demonstrator is unverified.",
+          "oembed_http_status": 200
+        }
+      ],
+      "protocol_source": "Standard PT hip program; Dr. Jo"
+    },
+    {
+      "id": "b10",
+      "name": "Hip flexor stretch (lunge or bed-edge)",
+      "area": "hips",
+      "phase": 2,
+      "purpose": "Tight hip flexors tilt the pelvis and load the low back. Gentle stretching helps many people with back stiffness.",
+      "setup": "Half-kneel on a cushion, or lie on a bed with one leg hanging off the edge (HSS version).",
+      "steps": [
+        "Tuck the pelvis slightly (small posterior tilt).",
+        "Shift weight forward until you feel a stretch at the front of the hip. Do not arch the back.",
+        "Hold 20 to 30 seconds, breathing slowly, then switch."
+      ],
+      "dose": "2 to 3 reps each side, once or twice a day.",
+      "feel": "A mild stretch at the front of the hip and thigh.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning. Also stop if the knee hurts. Use the bed-edge version instead.",
+      "easier": "Use the bed-edge version: lie on your back, hold one knee to the chest, and let the other leg hang off the bed. Hold 10 to 30 seconds.",
+      "harder": "Add an overhead reach with the arm on the same side as the back leg.",
+      "video_url": "https://www.youtube.com/watch?v=tsGPYSQbZx4",
+      "video_title": "Hip Flexor Stretch Lunge Position - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Short clip shows a woman in a green top.",
+      "oembed_http_status": 200,
+      "video_note": "Hip flexor stretch lunge.",
+      "protocol_source": "HSS Hip Flexor Stretch (hold 10 to 30 sec, 2 times daily); Dr. Jo"
+    },
+    {
+      "id": "b11",
+      "name": "Figure-4 glute and piriformis stretch",
+      "area": "hips",
+      "phase": 2,
+      "purpose": "Stretches the deep hip rotators and glutes, which can contribute to buttock and back pain.",
+      "setup": "Lie on your back, knees bent.",
+      "steps": [
+        "Cross the right ankle over the left thigh to form a figure 4.",
+        "Gently pull the left thigh toward you until a stretch is felt in the right buttock.",
+        "Hold 30 seconds, breathe slowly, then switch."
+      ],
+      "dose": "2 to 3 reps each side, once a day.",
+      "feel": "A mild stretch deep in the buttock.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Keep the standing foot on the floor and gently press the crossed knee away with the hand instead of pulling the thigh.",
+      "harder": "Hold 45 to 60 seconds, or pull the thigh in more.",
+      "video_url": "https://www.youtube.com/watch?v=2VE_NLcNMvQ",
+      "video_title": "Glute Figure 4 Stretch - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Short clip shows a woman in a green top.",
+      "oembed_http_status": 200,
+      "video_note": "Glute figure-4 stretch.",
+      "alt_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=0RmGdDluCp8&t=89s",
+          "video_title": "10 Best Back Pain Relief Exercises & Stretches (Basic) - Ask Doctor Jo",
+          "video_channel": "AskDoctorJo",
+          "demonstrator_female": true,
+          "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Thumbnail and frames show her.",
+          "video_start_seconds": 89,
+          "video_note": "Dr. Jo figure-4 at 1:29 in a ten-exercise routine.",
+          "oembed_http_status": 200
+        }
+      ],
+      "protocol_source": "Dr. Jo; standard PT hip program"
+    },
+    {
+      "id": "b12",
+      "name": "Hamstring stretch with a strap (lying)",
+      "area": "hips",
+      "phase": 2,
+      "purpose": "Tight hamstrings pull on the pelvis and limit forward bending. Stretch them lying down so the back stays supported.",
+      "setup": "Lie on your back with one knee bent, the other leg raised with a strap or towel around the foot.",
+      "steps": [
+        "Keep the pelvis flat and the lower belly lightly braced.",
+        "Gently straighten the knee until you feel a stretch in the back of the thigh.",
+        "Hold 20 to 30 seconds, then switch. Do not pull into pain."
+      ],
+      "dose": "2 to 3 reps each side, once a day.",
+      "feel": "A mild stretch behind the thigh. No pain in the back or tingling in the leg.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Keep the knee slightly bent. Do not use a strap.",
+      "harder": "Hold 45 seconds, or straighten the knee more.",
+      "video_url": "https://www.youtube.com/watch?v=0RmGdDluCp8&t=292s",
+      "video_title": "10 Best Back Pain Relief Exercises & Stretches (Basic) - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Thumbnail and frames show her.",
+      "oembed_http_status": 200,
+      "video_start_seconds": 292,
+      "video_note": "Dr. Jo hamstring stretch with strap at 4:52.",
+      "protocol_source": "HSS Hamstring Stretch; Dr. Jo"
+    },
+    {
+      "id": "b13",
+      "name": "Cat and cow (spinal mobility on hands and knees)",
+      "area": "back",
+      "phase": 2,
+      "purpose": "Gentle, rhythmic movement of the whole spine. Good for stiffness and for finding a comfortable direction.",
+      "setup": "On hands and knees, hands under shoulders, knees under hips.",
+      "steps": [
+        "Slowly round the back toward the ceiling, tucking the chin lightly (cat).",
+        "Then slowly let the belly sink and look slightly forward (cow). Keep the movement small and gentle.",
+        "Move at the pace of your breathing."
+      ],
+      "dose": "8 to 10 slow reps, once a day.",
+      "feel": "Gentle spinal movement. It should feel like warming up.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning. Also skip the cow part if arching the back or the neck hurts.",
+      "easier": "Do only the cat half, or do pelvic tilts on hands and knees.",
+      "harder": "Add a 5 second pause at each end.",
+      "video_url": "https://www.youtube.com/watch?v=Y-s5X4yKPCs",
+      "video_title": "Cat Stretch - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Short clip shows a woman in a pink top.",
+      "oembed_http_status": 200,
+      "video_note": "Cat stretch. The cow/dog is in extra_videos.",
+      "extra_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=2TMb8Qzezlo",
+          "video_title": "Cow, Dog Stretch - Ask Doctor Jo",
+          "video_channel": "AskDoctorJo",
+          "demonstrator_female": true,
+          "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Short clip shows a woman in a pink top.",
+          "video_note": "Cow, dog stretch",
+          "oembed_http_status": 200
+        }
+      ],
+      "alt_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=0RmGdDluCp8&t=153s",
+          "video_title": "10 Best Back Pain Relief Exercises & Stretches (Basic) - Ask Doctor Jo",
+          "video_channel": "AskDoctorJo",
+          "demonstrator_female": true,
+          "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Thumbnail and frames show her.",
+          "video_start_seconds": 153,
+          "video_note": "Dr. Jo cat-dog at 2:33 in a ten-exercise routine.",
+          "oembed_http_status": 200
+        }
+      ],
+      "protocol_source": "Dr. Jo; standard PT mobility"
+    },
+    {
+      "id": "b14",
+      "name": "Prone press-up (McKenzie extension)",
+      "area": "back",
+      "phase": 2,
+      "purpose": "A directional-preference exercise. If her back or leg pain centralizes when arching backward, a PT will use this one. If not, it is the wrong exercise.",
+      "setup": "Lie face down, hands under shoulders, forearms flat. Turn your head to the side or rest the forehead on a towel.",
+      "steps": [
+        "Breathe out and slowly straighten your elbows to arch the back up, keeping the hips and legs relaxed on the floor.",
+        "Go only as far as pain allows. Hold 2 to 10 seconds.",
+        "Lower slowly."
+      ],
+      "dose": "Start with 5 reps, once a day, then build toward 10 reps hold 10 seconds, 1 to 2 times a day (UCSF).",
+      "feel": "A stretch in the low back. Leg pain moving up toward the back or buttock is good (centralization).",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning. Stop if the neck hurts from looking up. Keep the head down.",
+      "easier": "Stay in prone on elbows (30 seconds x 10).",
+      "harder": "Full press-up with hips down, hold 10 seconds x 10.",
+      "video_url": "https://www.youtube.com/watch?v=UqSP7ZrHxRE",
+      "video_title": "Prone Press Ups - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Short clip shows a woman in a dark top.",
+      "oembed_http_status": 200,
+      "video_note": "Prone press-up with hips down.",
+      "only_if": "Only if prone lying (b5) was calming and her symptoms centralize or ease with extension. Do not use for stenosis-type pain that is worse with arching, or if leg symptoms spread. Ideally a PT confirms this first.",
+      "protocol_source": "UCSF McKenzie Back Program (press-ups, 10 sec x 10); HSS Press Up on Elbows (10 sec x 10); AFP 2018 directional preference"
+    },
+    {
+      "id": "n9",
+      "name": "Median nerve glide (arm nerve floss)",
+      "area": "neck",
+      "phase": 2,
+      "purpose": "Gently moves the nerves of the arm through their path when a PT has found neck-related arm symptoms. Slides, not stretches.",
+      "setup": "Sit tall, neck neutral. Arm out to the side with the elbow bent.",
+      "steps": [
+        "Slowly straighten the elbow and turn the palm up while keeping the neck still, or follow the PT's version.",
+        "Return smoothly. Move like a slow slide, not a stretch.",
+        "Only a mild pull is allowed."
+      ],
+      "dose": "About 10 slow reps, once a day. Dr. Jo warns that more can flare the nerve.",
+      "feel": "A mild stretch or tug in the arm. Symptoms should settle within minutes.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning. Also stop if tingling lingers after you stop.",
+      "easier": "Smaller range, or do 5 reps.",
+      "harder": "Add a gentle head tilt away only if a PT advises it.",
+      "video_url": "https://www.youtube.com/watch?v=f0RHZ6bnhxg",
+      "video_title": "Median Nerve Glides or Nerve Flossing - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter.",
+      "oembed_http_status": 200,
+      "video_note": "Dr. Jo median nerve glide.",
+      "only_if": "Only if a clinician has found arm symptoms from the neck. Skip if you have no arm symptoms. Do not use for numbness or weakness without a clinician review.",
+      "protocol_source": "Dr. Jo; NASS cervical exercise (symptoms should centralize)"
+    },
+    {
+      "id": "b15",
+      "name": "Sciatic nerve glide (supine slider)",
+      "area": "back",
+      "phase": 2,
+      "purpose": "A gentle slider for leg nerve irritation. It is not a stretch, and it is only for people with sciatic-type symptoms.",
+      "setup": "Lie on your back with the neck on a thin pillow, in neutral, and one knee bent to the chest holding behind the thigh.",
+      "steps": [
+        "Slowly straighten the knee while pulling the toes toward you, then bend the knee and point the toes. Keep the movement slow and smooth.",
+        "Keep the head still. Do not force the end of the range.",
+        "Stop at the first mild pull."
+      ],
+      "dose": "About 10 reps, once a day. Do not chase a stretch.",
+      "feel": "A mild tug along the back of the thigh and calf. It should settle in seconds.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning. Also stop if tingling or burning persists after you stop.",
+      "easier": "Smaller range, bend the knee more, or do 5 reps.",
+      "harder": "Add the opposite ankle movement only if a PT advises it.",
+      "video_url": "https://www.youtube.com/watch?v=4rXsELEeFis",
+      "video_title": "Supine Sciatic Nerve Glide | Improve Sciatic Nerve Pain for Golf Performance",
+      "video_channel": "Sophie Bargeron - SLB Performance Inc.",
+      "demonstrator_female": true,
+      "demonstrator_basis": "Channel is named for Sophie Bargeron (SLB Performance); thumbnail shows a woman. Name-based plus visual.",
+      "oembed_http_status": 200,
+      "video_note": "Supine sciatic nerve glide.",
+      "alt_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=XP1yzpFR6ho",
+          "video_title": "Nerve Glide - Sciatic - Ask Doctor Jo",
+          "video_channel": "AskDoctorJo",
+          "demonstrator_female": false,
+          "demonstrator_basis": "Dr. Jo channel short clip, but thumbnail shows a man in a blue shirt. Backup only.",
+          "video_note": "Dr. Jo supine sciatic glide. Backup only: thumbnail shows a man.",
+          "oembed_http_status": 200
+        }
+      ],
+      "only_if": "Only if you have leg symptoms like sciatica and a clinician agrees. Skip if there is numbness, weakness or leg pain that gets worse.",
+      "protocol_source": "Neural mobilization guidance (sliders before tensioners, gentle range); Dr. Jo"
+    },
+    {
+      "id": "b16",
+      "name": "McGill curl-up (neck-neutral)",
+      "area": "back",
+      "phase": 3,
+      "purpose": "Builds front-of-trunk endurance without flexing the spine. Part of the McGill Big 3.",
+      "setup": "Lie on your back with one knee bent and one leg straight. Place both hands under the arch of the low back. Keep the neck neutral.",
+      "steps": [
+        "Without flexing the low back, lift the head and shoulders very slightly off the floor, as one piece.",
+        "Hold 8 to 10 seconds.",
+        "Lower with control."
+      ],
+      "dose": "Reverse pyramid: 5 reps, 3 reps, then 1 rep each side, with 8 to 10 second holds. Once a day.",
+      "feel": "Work in the abdomen. The neck should not strain.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning. Also stop if the low back hurts or the front of the neck cramps. Keep the chin slightly tucked. Do not put hands behind the neck.",
+      "easier": "Lift only the shoulder blades by a half inch or do 3 reps.",
+      "harder": "Hold the lift 1 to 2 seconds longer. Do not add hands behind the neck.",
+      "video_url": "https://www.youtube.com/watch?v=psY64T9YZhM",
+      "video_title": "McGill Curl Up",
+      "video_channel": "Sports PT Lab | Physical Therapy",
+      "demonstrator_female": "unverified",
+      "demonstrator_basis": "Thumbnail shows a woman; channel is Sports PT Lab; no name confirmed.",
+      "oembed_http_status": 200,
+      "video_note": "McGill curl-up.",
+      "protocol_source": "McGill Big 3 (Harvard Health; ACE)"
+    },
+    {
+      "id": "b17",
+      "name": "Side plank (from knees)",
+      "area": "back",
+      "phase": 3,
+      "purpose": "Builds the side trunk muscles that help stabilize the spine. McGill Big 3.",
+      "setup": "Lie on one side with knees bent, elbow under the shoulder, forearm on the floor.",
+      "steps": [
+        "Lift the hips so the body forms a line from the knees to the shoulder.",
+        "Hold 8 to 10 seconds with steady breathing.",
+        "Lower and switch."
+      ],
+      "dose": "Reverse pyramid 5-3-1 on each side, 8 to 10 second holds.",
+      "feel": "Work in the side of the trunk and shoulder.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning. Also stop if the back or shoulder hurts. Keep the head in line with the spine.",
+      "easier": "Lift only a small amount, or use a hands-on-wall version.",
+      "harder": "Straight-leg side plank (see harder alt video).",
+      "video_url": "https://www.youtube.com/watch?v=nHfW1IRF7BI",
+      "video_title": "Side plank from knee | Pursuit Physical Therapy",
+      "video_channel": "Pursuit Physical Therapy",
+      "demonstrator_female": "unverified",
+      "demonstrator_basis": "Thumbnail shows a woman; channel is Pursuit PT; no name confirmed.",
+      "oembed_http_status": 200,
+      "video_note": "Side plank from knees.",
+      "alt_videos": [
+        {
+          "video_url": "https://www.youtube.com/watch?v=9dNL_mtObGQ",
+          "video_title": "Side Planks - Ask Doctor Jo",
+          "video_channel": "AskDoctorJo",
+          "demonstrator_female": true,
+          "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Short clip shows a woman in a pink top.",
+          "video_note": "Dr. Jo full side plank (harder)",
+          "oembed_http_status": 200
+        }
+      ],
+      "protocol_source": "McGill Big 3; Harvard Health; ACE"
+    },
+    {
+      "id": "b18",
+      "name": "Bird dog hold and single-leg bridge (progressions)",
+      "area": "back",
+      "phase": 3,
+      "purpose": "Progression of b8 and b6 for endurance. Keep the same form with longer holds or less support.",
+      "setup": "Same as b8 and b6.",
+      "steps": [
+        "Bird dog: hold 10 seconds, reverse pyramid 5-3-1.",
+        "Single-leg bridge: lift one foot off the floor at the top of the bridge, keep the hips level, hold 3 to 5 seconds."
+      ],
+      "dose": "Once a day. Add one new progression at a time.",
+      "feel": "More effort in the glutes and trunk. No back pain.",
+      "stop_if": "Pain climbs above 3/10, pain, tingling or numbness travels further down a leg, new weakness appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Return to b8 or b6.",
+      "harder": "Add a band above the knees.",
+      "video_url": "https://www.youtube.com/watch?v=9bl48SV62u4",
+      "video_title": "Single Leg Bridging - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": "unverified",
+      "demonstrator_basis": "Not checked visually.",
+      "oembed_http_status": 200,
+      "video_note": "Single-leg bridge. Demonstrator not verified.",
+      "protocol_source": "Dr. Jo (bridge 15 to 25 reps then single leg); McGill reverse pyramid"
+    },
+    {
+      "id": "n10",
+      "name": "Prone I-T-W-Y (scapular strengthening, advanced)",
+      "area": "neck",
+      "phase": 3,
+      "purpose": "Strengthens the lower and mid trapezius and the muscles that hold the head and shoulder blades. This is lying face down so it only works if the neck tolerates it.",
+      "setup": "Lie face down on a bed or mat with a folded towel under the forehead so the neck stays neutral. Arms by your sides.",
+      "steps": [
+        "Lift the arms in the shape of an I (overhead), a Y, a T (straight out), and a W (elbows bent), one at a time, with thumbs up.",
+        "Squeeze the shoulder blades down and back. Keep the head still.",
+        "Hold 2 seconds, lower slowly."
+      ],
+      "dose": "5 to 8 reps of each shape, once a day, no weight.",
+      "feel": "Work between the shoulder blades. Not in the neck.",
+      "stop_if": "Pain climbs above 3/10, pain or tingling travels into the arm or hand, headache, dizziness, nausea or vision change appears, or symptoms are worse an hour later or the next morning.",
+      "easier": "Do the shapes against the wall (n8) or lie on the bed with the arms hanging off the edge.",
+      "harder": "Add 1 lb weights or a light band.",
+      "video_url": "https://www.youtube.com/watch?v=Yv6sUKOwOY8",
+      "video_title": "Prone ITWYs for Shoulder - Ask Doctor Jo",
+      "video_channel": "AskDoctorJo",
+      "demonstrator_female": true,
+      "demonstrator_basis": "AskDoctorJo channel host Dr. Jo is a woman (YouTube Blog, Apr 14 2021). Thumbnail/frames show a woman presenter. Short clip shows a woman in a pink top.",
+      "oembed_http_status": 200,
+      "video_note": "Prone I, T, W, Ys.",
+      "only_if": "Only if lying face down is comfortable for the neck. Skip and stay with the wall angel (n8) if not.",
+      "protocol_source": "HSS cervical non-op rehab guidelines (I/T/Y series); Dr. Jo"
+    }
+  ],
+  "global_rules": {
+    "pain_scale": "Use the traffic-light rule. Green: 0 to 3/10 during, back to baseline within an hour. Yellow: 4 to 5/10 or a lasting ache, so cut the dose in half and hold at the same level. Red: 6/10 or more, sharp or electric pain, or symptoms traveling into an arm or leg, so stop that move and drop back a phase.",
+    "next_day_check": "The most important rule. If pain or stiffness is worse the next morning than before, the dose was too high. Repeat the previous day's dose at half the reps.",
+    "sources_for_pain_rule": [
+      "NHS inform (0 to 3 minimal, 4 to 5 acceptable, 6 to 10 excessive; no worse next morning)",
+      "Dynamic Health NHS (up to 4/10 is ok if it eases within 45 minutes)"
+    ],
+    "daily_vs_less": "Gentle moves can be done daily. Strength moves (n5, b7, b8, b16, b17, b18, n10) are best 3 to 5 days a week with rest days.",
+    "breathing": "Never hold your breath. Breathe out on the effort.",
+    "walking": "A short daily walk is part of the protocol. Start with 5 to 10 minutes and add 1 to 2 minutes a week. NICE and the Cochrane reviews support staying active.",
+    "clinician_first": "These are standard home PT exercises, not a diagnosis. One visit with a physical therapist (ideally one who does McKenzie or MDT assessment) is the best way to choose between the extension and flexion options and to confirm the nerve glides."
+  },
+  "red_flags": [
+    "Back: loss of bladder or bowel control, trouble starting to urinate, numbness in the groin or saddle area, or numbness or weakness in both legs (possible cauda equina, an emergency).",
+    "Back: progressive leg weakness or numbness, new foot drop, fever with back pain, unexplained weight loss, a history of cancer, pain that is worst at night and does not ease with position, or back pain after significant trauma or a fall (especially with osteoporosis).",
+    "Neck: clumsy or weak hands, trouble with buttons or handwriting, balance or walking problems, electric shocks down the spine when bending the neck, or bowel or bladder changes (possible myelopathy).",
+    "Neck: sudden severe or unusual headache with neck pain, or dizziness, double vision, slurred speech, trouble swallowing, drop attacks, facial numbness or nausea (possible vascular problem, urgent).",
+    "Arm or leg pain, numbness or weakness that is getting worse or spreading."
+  ],
+  "when_not_to_use": {
+    "extension (prone lying, prone press-up)": "Do not use if arching backward makes back pain worse, if leg pain moves further down the leg, if there is numbness, or if you have stenosis-type pain (leg symptoms or heaviness when standing or walking that ease when you sit or bend forward). HSS says movements that extend the spine can aggravate stenosis. Use only with a clear directional preference or a PT's guidance.",
+    "flexion (knee to chest, Williams exercises)": "HSS says too much forward bending is not advised for herniated discs. Skip if bending forward, long sitting or knee-to-chest brings on or worsens back or leg pain. Williams-style flexion tends to suit stenosis or spondylolisthesis-type pain better than disc-type pain.",
+    "how you can test it safely": "Try each direction for a short, easy trial. Whichever direction reduces pain, pain spreading, or stiffness within a few minutes and does not leave you worse the next day is the direction to keep. If both feel the same or neither helps, use the neutral moves (pelvic tilts, bracing, bridges, bird dog) and see a PT.",
+    "nerve glides": "Only for symptoms that run into an arm or leg, and only when a clinician agrees. Sliders, not stretches. Stop if symptoms linger or spread.",
+    "prone positions for the neck": "Lying face down twists or extends the neck. If it hurts the neck, skip prone lying, press-ups and prone I-T-W-Y and use the wall angel instead."
+  },
+  "notes": [
+    "Demonstrator note: AskDoctorJo (Dr. Jo, a Doctor of Physical Therapy) is confirmed as a woman (YouTube Blog, Apr 14 2021). Some short clips on her channel show a man (her partner), so each video here was checked against its thumbnail. Where the demonstrator's gender could not be confirmed, demonstrator_female is 'unverified' with the basis noted.",
+    "Videos were verified with the YouTube oEmbed endpoint (HTTP 200) on the date of the build. The oembed_http_status field shows the result.",
+    "Some links use a start time (&t=). Open them to jump to the exercise within a longer video.",
+    "Walking has no video. It is a daily 5 to 10 minute walk."
+  ]
+}

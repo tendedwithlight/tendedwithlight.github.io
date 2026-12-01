@@ -799,6 +799,91 @@
   .cyc-legend .lg.fert { background:rgba(126,155,122,0.30); }
   .cyc-legend .lg.ov { box-shadow:inset 0 0 0 2px #7E9B7A; }
   .book-saverow { display:flex; align-items:center; gap:12px; margin-top:16px; flex-wrap:wrap; }
+
+  /* Gentle Strength */
+  .cloud-warn { font-size:11px; font-weight:600; color:#A35340; letter-spacing:0; max-width:118px; line-height:1.25; text-align:right; }
+  #cloudErr.cloud-warn { max-width:none; text-align:center; font-size:14px; }
+  .cloudbtn.warn { color:#A35340; border-color:rgba(163,83,64,.5); }
+  .gs-stack { display:grid; gap:12px; }
+  .gs-nav { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px; }
+  .gs-nav button { min-height:44px; padding:8px 14px; border-radius:999px; border:1px solid var(--line);
+    background:var(--paper); color:var(--ink); font-family:inherit; font-weight:600; font-size:14px; cursor:pointer; }
+  .gs-nav button.on { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .gs-go { width:100%; justify-content:center; min-height:52px; font-size:16px; margin-top:8px; }
+  .gs-go:disabled { opacity:.45; cursor:not-allowed; }
+  .gs-stop { background:#F8E4DC; color:#7A3024; }
+  .gs-note { border-radius:16px; padding:14px 16px; background:#E7F0E4; color:#244433; margin:10px 0; }
+  .gs-note strong { display:block; margin-bottom:4px; }
+  .gs-note p { margin:0; }
+  .gs-note.y { background:#F8EFCF; color:#5C4512; }
+  .gs-note.r { background:#F8E4DC; color:#7A3024; }
+  .gs-err { color:#8C3A2C; font-weight:600; margin:0; }
+  .gs-check { display:flex; gap:12px; align-items:flex-start; font-size:15px; line-height:1.45; }
+  .gs-check input { width:22px; height:22px; margin-top:2px; flex:none; accent-color:#4F7D62; }
+  .gs-art { position:relative; border-radius:18px; overflow:hidden; min-height:120px; background:
+    radial-gradient(circle at 80% 10%, #F8F0DE, transparent 46%), linear-gradient(145deg, #E4EFE3, #F6E7DC); }
+  .gs-art.tall { min-height:190px; }
+  .gs-type { min-height:120px; display:grid; place-items:center; text-align:center; padding:18px; }
+  .gs-art.tall .gs-type { min-height:190px; }
+  .gs-type span { font-family:"Playfair Display", serif; font-size:26px; line-height:1.15; color:#3E5C48; }
+  .gs-art img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .gs-hero { display:grid; gap:12px; }
+  .gs-spread { display:flex; justify-content:space-between; align-items:center; gap:10px; }
+  .gs-weeks { display:grid; grid-template-columns:repeat(12, 1fr); gap:4px; margin:10px 0 6px; }
+  .gs-weeks i { display:block; height:8px; border-radius:8px; background:#E4DDD4; }
+  .gs-weeks i.done { background:#A9C4AE; }
+  .gs-weeks i.now { background:#4F7D62; }
+  .gs-row { display:flex; gap:12px; align-items:center; width:100%; text-align:left; border:0; border-top:1px solid var(--line);
+    background:transparent; padding:12px 0; font-family:inherit; color:inherit; cursor:pointer; min-height:72px; }
+  .gs-row.static { cursor:default; }
+  .gs-row b { display:block; font-weight:600; line-height:1.3; }
+  .gs-row small { color:var(--ink-soft); font-size:13px; }
+  .gs-row-art { width:74px; flex:none; }
+  .gs-row-art .gs-art, .gs-row-art .gs-type { min-height:58px; border-radius:12px; }
+  .gs-row-art .gs-type span { font-size:12px; }
+  .gs-row-art .gs-art img { border-radius:12px; }
+  .gs-bar { height:8px; background:#E7E1D8; border-radius:8px; overflow:hidden; margin:8px 0 14px; }
+  .gs-bar span { display:block; height:100%; background:#4F7D62; }
+  .gs-title { font-family:"Playfair Display", serif; font-weight:500; font-size:32px; line-height:1.15; margin:6px 0 8px; }
+  .gs-steps { margin:8px 0 0; padding-left:1.2em; }
+  .gs-steps li { margin:8px 0; }
+  .gs-pair { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .gs-timer { text-align:center; background:#E7F0E4; border-radius:18px; padding:16px 12px; margin-top:12px; }
+  .gs-num { font-family:"Playfair Display", serif; font-size:56px; line-height:1; font-variant-numeric:tabular-nums; color:#244433; }
+  .gs-video { width:100%; aspect-ratio:16/9; border:0; border-radius:14px; background:#24382c; margin-top:10px; }
+  .gs-score { display:grid; grid-template-columns:repeat(6, 1fr); gap:8px; }
+  .gs-score button { min-height:48px; border-radius:12px; border:1px solid var(--line); font-family:inherit; font-weight:600; font-size:16px; background:#E7F0E4; color:#2C5A3C; cursor:pointer; }
+  .gs-score button.y { background:#F8EFCF; color:#6E5014; }
+  .gs-score button.r { background:#F8E4DC; color:#8C3A2C; }
+  .gs-score button.on { outline:2px solid currentColor; outline-offset:1px; }
+  .gs-choices { display:flex; flex-wrap:wrap; gap:8px; }
+  .gs-choice { min-height:44px; padding:8px 14px; border-radius:999px; border:1px solid var(--line); background:var(--paper);
+    font-family:inherit; font-weight:600; color:var(--ink); cursor:pointer; }
+  .gs-choice.on { background:#4F7D62; color:#fff; border-color:#4F7D62; }
+  .gs-stats { display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; margin-bottom:12px; }
+  .gs-stats div { background:#E7F0E4; border-radius:16px; text-align:center; padding:12px 6px; }
+  .gs-stats b { display:block; font-family:"Playfair Display", serif; font-size:28px; font-weight:500; }
+  .gs-stats span { font-size:12px; color:var(--ink-soft); }
+  .gs-cal { display:grid; grid-template-columns:repeat(7, 1fr); gap:5px; text-align:center; margin-top:8px; }
+  .gs-dow { font-size:11px; color:var(--ink-soft); font-weight:600; }
+  .gs-day { height:36px; border-radius:10px; display:grid; place-items:center; background:#F6F1EA; font-size:13px; }
+  .gs-day.empty { background:transparent; }
+  .gs-day.green { background:#D7E8D4; color:#244433; }
+  .gs-day.yellow { background:#F8EFCF; color:#5C4512; }
+  .gs-day.red { background:#F8E4DC; color:#7A3024; }
+  .gs-day.pending { background:#E6E4DE; }
+  .gs-day.today { outline:1px solid #4F7D62; }
+  .gs-pill { border-radius:999px; padding:4px 8px; font-size:12px; font-weight:600; background:#E7F0E4; color:#244433; }
+  .gs-pill.yellow { background:#F8EFCF; color:#5C4512; }
+  .gs-pill.red { background:#F8E4DC; color:#7A3024; }
+  .gs-pill.pending { background:#E6E4DE; color:var(--ink-soft); }
+  .gs-chart { width:100%; height:auto; display:block; }
+  .gs-details { border-top:1px solid var(--line); padding:10px 0; }
+  .gs-details summary { cursor:pointer; font-weight:600; min-height:40px; display:flex; align-items:center; }
+  @media (max-width:420px){
+    .gs-score { grid-template-columns:repeat(4, 1fr); }
+    .gs-title { font-size:28px; }
+  }
 </style>
 </head>
 <body>
@@ -808,6 +893,7 @@
   <header class="topbar">
     <div class="tb-brand"><span class="spark">✦</span><h1 id="topTitle">Lumen</h1></div>
     <div class="tb-actions">
+      <span id="cloudWarn" class="cloud-warn" hidden>not backed up</span>
       <button class="cloudbtn" id="cloudBtn" aria-label="Backup & sync" style="display:none"></button>
       <button class="hardbtn" id="hardBtn" aria-label="Hard day support"></button>
     </div>
@@ -1245,7 +1331,7 @@ let DATA = loadData();
    box comes back empty. Fields that are meant to be released rather than kept
    (a passcode, the "let it go" box) are skipped.
    ------------------------------------------------------------------------ */
-const DRAFT_SKIP = { ventNew:1, ventTry:1, cloudEmail:1, ltDate:1, comfort:1,
+const DRAFT_SKIP = { ventNew:1, ventTry:1, cloudEmail:1, cloudCode:1, ltDate:1, comfort:1,
                      letGoText:1, todayNote:1, missionWhy:1, familyNote:1,
                      importFile:1, search:1,
                      bkTitle:1, bkAuthor:1, bkGist:1, bkReview:1, bkSpoil:1, bkQuote:1, bkRec:1,
@@ -1305,31 +1391,236 @@ function cloudInit(){
     try{
       _sb=window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth:{ persistSession:true, autoRefreshToken:true, detectSessionInUrl:true } });
       _sb.auth.getSession().then(({data})=>{ if(data&&data.session){ _sbUser=data.session.user; cloudPull().then(updateCloudUI); } updateCloudUI(); });
-      _sb.auth.onAuthStateChange((_e, s)=>{ _sbUser = s ? s.user : null; if(_sbUser){ cloudPull().then(updateCloudUI); } updateCloudUI(); });
+      _sb.auth.onAuthStateChange((_e, s)=>{
+        _sbUser = s ? s.user : null;
+        if(_sbUser){ cloudPull().then(updateCloudUI); }
+        updateCloudUI();
+        const panel=document.getElementById("cloudOverlay");
+        if(panel && panel.classList.contains("show")) openCloudPanel();
+      });
     }catch(e){}
   });
 }
-async function cloudPull(){
-  if(!_sb || !_sbUser) return;
+const SYNC_META = "lumen.syncMeta";
+function readSyncMeta(){
+  try { return JSON.parse(localStorage.getItem(SYNC_META)) || {}; }
+  catch(e){ return {}; }
+}
+function writeSyncMeta(patch){
+  const next = Object.assign(readSyncMeta(), patch || {});
+  try { localStorage.setItem(SYNC_META, JSON.stringify(next)); } catch(e){}
+  return next;
+}
+let _syncMeta = readSyncMeta();
+let _cloudOk = _syncMeta.ok === true ? true : (_syncMeta.ok === false ? false : null);
+let _cloudErr = _syncMeta.error || "";
+let _pushGen = 0, _pulling = false;
+let _cloudEmailPending = "", _cloudCodeSent = false;
+function valueEmpty(v){
+  if(v == null) return true;
+  if(typeof v === "string") return v.trim() === "";
+  if(Array.isArray(v)) return v.length === 0;
+  if(typeof v === "object") return Object.keys(v).length === 0;
+  return false;
+}
+function asCloudObject(v){
+  if(!v) return null;
+  if(typeof v === "string"){ try { v = JSON.parse(v); } catch(e){ return null; } }
+  if(typeof v === "object" && !Array.isArray(v)) return v;
+  return null;
+}
+function recordEmpty(obj){
+  const o = asCloudObject(obj);
+  if(!o) return true;
+  const keys = Object.keys(o).filter(k => k !== "_updatedAt" && k !== "_migrated1");
+  if(!keys.length) return true;
+  return keys.every(k => valueEmpty(o[k]));
+}
+function richness(obj){
+  const o = asCloudObject(obj) || {};
+  let n = 0;
+  ["pages","journal","books","wins","healthNotes","weightLog","appointments","workoutLog","studies","letters","gallery","discoveries","gratitude"].forEach(k => {
+    if(Array.isArray(o[k])) n += o[k].length;
+  });
+  n += Object.keys(o.checkins || {}).length;
+  (o.children || []).forEach(c => {
+    n += ((c && c.notes) || []).length;
+    n += ((c && c.moments) || []).length;
+  });
+  const g = o.gentleStrength;
+  if(g && Array.isArray(g.sessions)) n += g.sessions.length;
+  if(g && g.accepted) n += 1;
+  return n;
+}
+// push: this phone wins. pull: cloud is newer and at least as full, so merge after a snapshot.
+function cloudChoose(local, cloud){
+  const loc = asCloudObject(local) || {};
+  const rem = asCloudObject(cloud);
+  const localU = +(loc._updatedAt) || 0;
+  const cloudU = +(rem && rem._updatedAt) || 0;
+  if(!rem || recordEmpty(rem) || cloudU < localU || richness(loc) > richness(rem)) return "push";
+  if(cloudU === localU) return "same";
+  return "pull";
+}
+function snapshotLocal(){
   try{
-    const { data, error } = await _sb.from("lumen_state").select("data").eq("user_id", _sbUser.id).maybeSingle();
-    if(error) return;
-    if(data && data.data){
-      const cloudU = +((data.data && data.data._updatedAt)||0);
-      const localU = +((DATA && DATA._updatedAt)||0);
-      if(cloudU > localU){ DATA = data.data; saveLocalOnly(DATA); if(typeof render==="function") render(); }
-      else if(localU > cloudU){ cloudPush(); }
-    } else { cloudPush(); } // first time on this account — seed the cloud with what she has
-  }catch(e){}
+    const raw = localStorage.getItem(KEY);
+    if(raw) localStorage.setItem("lumen.v1.backup", raw);
+  }catch(e){ console.error("[lumen] could not keep a local copy before sync", e); }
+}
+function mergeCloud(cloud, local){
+  const c = asCloudObject(cloud) || {};
+  const l = asCloudObject(local) || {};
+  const out = {};
+  let kept = false;
+  const seen = {};
+  Object.keys(c).concat(Object.keys(l)).forEach(k => {
+    if(seen[k] || k === "_updatedAt") return;
+    seen[k] = 1;
+    const cv = c[k], lv = l[k];
+    if((cv === undefined || valueEmpty(cv)) && lv !== undefined && !valueEmpty(lv)){
+      out[k] = lv; kept = true;
+    } else if(cv !== undefined) out[k] = cv;
+    else { out[k] = lv; kept = true; }
+  });
+  out._updatedAt = kept ? Date.now() : (+c._updatedAt || Date.now());
+  return { data: out, kept: kept };
+}
+function syncWhenText(){
+  const m = readSyncMeta();
+  if(m.lastOk){
+    const when = new Date(m.lastOk).toLocaleString(undefined, { month:"short", day:"numeric", hour:"numeric", minute:"2-digit" });
+    if(m.ok === false) return "Last synced " + when + ". The latest try did not save.";
+    return "Last synced " + when + ".";
+  }
+  if(m.ok === false) return "Not synced from this phone yet.";
+  return "Not synced from this phone yet.";
+}
+function cloudRedirectTo(){
+  // Magic links must return to a stable URL. A leftover ?code= is not on the
+  // Supabase redirect allowlist, so drop the query and the hash.
+  try{
+    const u = new URL(window.location.href);
+    u.hash = "";
+    u.search = "";
+    return u.origin + u.pathname;
+  }catch(e){
+    return String(window.location.href || "").split("#")[0].split("?")[0];
+  }
+}
+function markCloud(ok, errMsg){
+  _cloudOk = !!ok;
+  if(ok){
+    _cloudErr = "";
+    writeSyncMeta({ ok:true, at: Date.now(), lastOk: Date.now(), error:"" });
+  } else {
+    _cloudErr = errMsg || "The backup did not save.";
+    writeSyncMeta({ ok:false, at: Date.now(), error: _cloudErr });
+  }
+  updateCloudUI();
+  const when = document.getElementById("cloudWhen");
+  const err = document.getElementById("cloudErr");
+  if(when) when.textContent = syncWhenText();
+  if(err){ err.hidden = _cloudOk !== false; err.textContent = _cloudErr || ""; }
+}
+function cloudFailMessage(err){
+  if(typeof navigator !== "undefined" && navigator.onLine === false) return "You are offline. I'll try again when you are back online.";
+  const msg = (err && (err.message || err.msg || err.error_description)) || "";
+  if(/jwt|session|auth/i.test(msg)) return "The sign-in on this phone expired. Request a new code, then sync again.";
+  return msg || "The backup did not save. Your words are still on this phone.";
+}
+async function cloudPull(){
+  if(!_sb || !_sbUser || _pulling) return "skip";
+  _pulling = true;
+  try{
+    const { data, error } = await _sb.from("lumen_state").select("data, updated_at").eq("user_id", _sbUser.id).maybeSingle();
+    if(error){
+      console.error("[lumen] cloud backup read failed", error);
+      markCloud(false, cloudFailMessage(error));
+      return "error";
+    }
+    const cloud = data && data.data ? asCloudObject(data.data) : null;
+    const choice = cloudChoose(DATA, cloud);
+    if(choice === "push"){
+      await cloudPush();
+      return "push";
+    }
+    if(choice === "same"){
+      if(_cloudOk !== false) markCloud(true);
+      return "same";
+    }
+    // Cloud is newer and at least as full. Keep a copy of this phone first.
+    snapshotLocal();
+    const merged = mergeCloud(cloud, DATA);
+    DATA = merged.data;
+    if(typeof gentleHeal === "function") gentleHeal();
+    saveLocalOnly(DATA);
+    if(typeof render === "function") render();
+    if(merged.kept || (DATA.gentleStrength && !(cloud && cloud.gentleStrength))) await cloudPush();
+    else markCloud(true);
+    return "pull";
+  }catch(e){
+    console.error("[lumen] cloud backup read failed", e);
+    markCloud(false, cloudFailMessage(e));
+    return "error";
+  }finally{
+    _pulling = false;
+  }
 }
 function cloudPush(){
-  if(!_sb || !_sbUser) return;
-  try{ _sb.from("lumen_state").upsert({ user_id:_sbUser.id, data:DATA, updated_at:new Date().toISOString() }).then(()=>updateCloudUI()); }catch(e){}
+  if(!_sb || !_sbUser) return Promise.resolve(false);
+  const gen = ++_pushGen;
+  let payload;
+  try{ payload = JSON.parse(JSON.stringify(DATA)); }
+  catch(e){
+    console.error("[lumen] cloud backup failed", e);
+    markCloud(false, "This phone's data could not be prepared for backup.");
+    return Promise.resolve(false);
+  }
+  return _sb.from("lumen_state").upsert(
+    { user_id:_sbUser.id, data:payload, updated_at:new Date().toISOString() },
+    { onConflict:"user_id" }
+  ).then(function(res){
+    if(gen !== _pushGen) return false;
+    if(res && res.error){
+      console.error("[lumen] cloud backup failed", res.error);
+      markCloud(false, cloudFailMessage(res.error));
+      return false;
+    }
+    markCloud(true);
+    return true;
+  }).catch(function(e){
+    if(gen !== _pushGen) return false;
+    console.error("[lumen] cloud backup failed", e);
+    markCloud(false, cloudFailMessage(e));
+    return false;
+  });
 }
 function scheduleCloudPush(){ if(!cloudEnabled() || !_sbUser) return; if(_pushT) clearTimeout(_pushT); _pushT=setTimeout(cloudPush, 1500); }
+async function cloudSendCode(email){
+  if(!_sb || !email) return {ok:false, msg:"Not ready. Check your connection."};
+  try{
+    const { error } = await _sb.auth.signInWithOtp({
+      email: email.trim(),
+      options: { shouldCreateUser: true }
+    });
+    if(error) return {ok:false, msg: error.message || "The code could not be sent."};
+    return {ok:true};
+  }catch(e){ return {ok:false, msg:"The code could not be sent."}; }
+}
+async function cloudVerifyCode(email, token){
+  if(!_sb) return {ok:false, msg:"Not ready. Check your connection."};
+  const code = String(token || "").replace(/\D/g, "");
+  if(!/^\d{6}$/.test(code)) return {ok:false, msg:"Enter the 6 digit code from the email."};
+  try{
+    const { data, error } = await _sb.auth.verifyOtp({ email: email.trim(), token: code, type: "email" });
+    if(error) return {ok:false, msg: error.message || "That code did not work. Request a new one."};
+    return {ok:true, data: data};
+  }catch(e){ return {ok:false, msg:"That code did not work. Request a new one."}; }
+}
 async function cloudSignIn(email){
-  if(!_sb || !email) return {ok:false, msg:"Not ready — check your connection."};
-  try{ const { error } = await _sb.auth.signInWithOtp({ email:email.trim(), options:{ emailRedirectTo: window.location.href.split("#")[0] } });
+  if(!_sb || !email) return {ok:false, msg:"Not ready. Check your connection."};
+  try{ const { error } = await _sb.auth.signInWithOtp({ email:email.trim(), options:{ emailRedirectTo: cloudRedirectTo() } });
     if(error) return {ok:false, msg:error.message||"Something went wrong."};
     return {ok:true};
   }catch(e){ return {ok:false, msg:"Something went wrong."}; }
@@ -1337,18 +1628,27 @@ async function cloudSignIn(email){
 async function cloudSignOut(){ try{ if(_sb) await _sb.auth.signOut(); }catch(e){} _sbUser=null; updateCloudUI(); }
 function updateCloudUI(){
   const btn=document.getElementById("cloudBtn"); if(!btn) return;
-  if(!cloudEnabled()){ btn.style.display="none"; return; }
+  const warn=document.getElementById("cloudWarn");
+  if(!cloudEnabled()){ btn.style.display="none"; if(warn) warn.hidden=true; return; }
   btn.style.display="flex";
-  btn.classList.toggle("synced", !!_sbUser);
+  const bad = !!(_sbUser && _cloudOk===false);
+  btn.classList.toggle("synced", !!_sbUser && !bad);
+  btn.classList.toggle("warn", bad);
   btn.innerHTML=icon("cloud", 19, "currentColor");
-  btn.title=_sbUser ? ("Synced — "+(_sbUser.email||"")) : "Back up & sync";
+  const when = syncWhenText();
+  btn.title = bad ? ("Not backed up. " + (_cloudErr || "")) : (_sbUser ? when : "Back up and sync");
+  btn.setAttribute("aria-label", bad ? "Backup failed" : "Backup and sync");
+  if(warn){
+    warn.hidden = !bad;
+    warn.textContent = "not backed up";
+  }
 }
 function openCloudPanel(){
   const o=document.getElementById("cloudOverlay"); if(!o) return;
   const backupBlock = `
       <div style="margin-top:18px;border-top:1px solid var(--line);padding-top:16px;text-align:left">
         <h3 style="margin:0 0 4px;font-size:16px">Getting a new phone?</h3>
-        <p class="sub" style="margin:0 0 12px">Save one file with <b>everything</b> — your words and every photo &amp; attachment. Keep it safe (email it to yourself, or save to Files). On the new phone, open Lumen and tap <b>Restore</b>.</p>
+        <p class="sub" style="margin:0 0 12px">Save one file with <b>everything</b>, your words and every photo and attachment. Keep it safe (email it to yourself, or save to Files). On the new phone, open Lumen and tap <b>Restore</b>.</p>
         <div class="row" style="gap:10px;flex-wrap:wrap;justify-content:center">
           <button class="btn tiny" id="lumenBackupBtn">Back up everything</button>
           <label class="btn tiny ghost" for="lumenRestoreInput" style="cursor:pointer">Restore from a backup</label>
@@ -1356,34 +1656,83 @@ function openCloudPanel(){
         </div>
         <p class="sub" id="lumenBackupMsg" style="margin-top:10px;display:none"></p>
       </div>`;
+  const errBlock = `<p class="cloud-warn" id="cloudErr" style="margin-top:10px" ${_cloudOk===false ? "" : "hidden"}>${esc(_cloudErr || "")}</p>`;
   const inner = _sbUser ? `<div class="cloud-card">
       <button class="cloud-close" onclick="closeCloudPanel()" aria-label="Close">✕</button>
       <div style="color:#7E9B7A;margin-bottom:8px">${icon("cloud",30,"#7E9B7A")}</div>
-      <h3>Backed up &amp; syncing ✦</h3>
-      <p class="sub">Everything you do saves safely and follows you across your phone and computer — automatically, privately, just for you.</p>
+      <h3>${_cloudOk===false ? "Signed in, not backed up" : "Backed up"}</h3>
+      <p class="sub" id="cloudWhen">${esc(syncWhenText())}</p>
+      ${errBlock}
+      <p class="sub">Sync sends this phone's copy up. An empty backup will not replace what is already here.</p>
       <p class="sub" style="margin-top:10px"><b>${esc(_sbUser.email||"")}</b></p>
-      <div class="row" style="justify-content:center;margin-top:16px"><button class="btn ghost tiny" id="cloudOutBtn">Sign out on this device</button></div>
+      <div class="row" style="justify-content:center;margin-top:16px;gap:8px">
+        <button class="btn tiny" id="cloudSyncBtn">Sync now</button>
+        <button class="btn ghost tiny" id="cloudOutBtn">Sign out on this device</button>
+      </div>
       ${backupBlock}
     </div>` : `<div class="cloud-card">
       <button class="cloud-close" onclick="closeCloudPanel()" aria-label="Close">✕</button>
       <div style="color:var(--accent);margin-bottom:8px">${icon("cloud",30,"currentColor")}</div>
       <h3>Keep everything safe</h3>
-      <p class="sub">Add your email and I'll send a one-tap sign-in link. After that, everything backs up and syncs across your phone and computer — automatically, and only ever for you.</p>
-      <input type="email" id="cloudEmail" inputmode="email" autocomplete="email" placeholder="you@email.com" />
-      <div class="row" style="justify-content:center;margin-top:14px"><button class="btn tiny" id="cloudInBtn">Send my sign-in link</button></div>
+      <p class="sub">Your words stay on this phone either way. To copy them to your private backup, I'll email a 6 digit code. Type it here. That works in the home screen app.</p>
+      <p class="sub">A link in the email opens in Safari, which does not share its sign-in with the home screen app. The code is the sure way.</p>
+      <input type="email" id="cloudEmail" inputmode="email" autocomplete="email" placeholder="you@email.com" value="${esc(_cloudEmailPending || "")}" />
+      <div class="row" style="justify-content:center;margin-top:14px;gap:8px">
+        <button class="btn tiny" id="cloudCodeBtn">Email me a code</button>
+        <button class="btn ghost tiny" id="cloudInBtn">Email me a link instead</button>
+      </div>
+      <div id="cloudCodeBox" style="margin-top:14px;${_cloudCodeSent ? "" : "display:none"}">
+        <input type="text" id="cloudCode" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="6 digit code" />
+        <div class="row" style="justify-content:center;margin-top:10px"><button class="btn tiny" id="cloudVerifyBtn">Sign in with this code</button></div>
+      </div>
       <p class="sub" id="cloudMsg" style="margin-top:12px;display:none"></p>
       ${backupBlock}
     </div>`;
   o.innerHTML=inner; o.classList.add("show"); document.body.style.overflow="hidden";
+  const msg=document.getElementById("cloudMsg");
+  function showMsg(t){ if(msg){ msg.style.display="block"; msg.textContent=t; } }
+  function emailVal(){ return ((document.getElementById("cloudEmail")||{}).value||"").trim(); }
+  const codeBtn=document.getElementById("cloudCodeBtn");
+  if(codeBtn) codeBtn.addEventListener("click", async ()=>{
+    const email=emailVal();
+    if(!/.+@.+\..+/.test(email)){ showMsg("Please enter a valid email address."); return; }
+    codeBtn.disabled=true; codeBtn.textContent="Sending…";
+    const r=await cloudSendCode(email);
+    _cloudEmailPending=email;
+    if(r.ok){
+      _cloudCodeSent=true;
+      const box=document.getElementById("cloudCodeBox");
+      if(box) box.style.display="block";
+      showMsg("Check your email for a 6 digit code and type it below. You can ignore the link if you are in the home screen app.");
+    } else showMsg(r.msg || "The code could not be sent.");
+    codeBtn.disabled=false; codeBtn.textContent="Email me a code";
+  });
+  const verifyBtn=document.getElementById("cloudVerifyBtn");
+  if(verifyBtn) verifyBtn.addEventListener("click", async ()=>{
+    const email=emailVal() || _cloudEmailPending;
+    const token=(document.getElementById("cloudCode")||{}).value||"";
+    verifyBtn.disabled=true; verifyBtn.textContent="Checking…";
+    const r=await cloudVerifyCode(email, token);
+    if(r.ok){
+      _cloudCodeSent=false;
+      showMsg("Signed in. Syncing this phone now.");
+    } else showMsg(r.msg || "That code did not work.");
+    verifyBtn.disabled=false; verifyBtn.textContent="Sign in with this code";
+  });
   const inBtn=document.getElementById("cloudInBtn");
   if(inBtn) inBtn.addEventListener("click", async ()=>{
-    const email=((document.getElementById("cloudEmail")||{}).value||"").trim();
-    const msg=document.getElementById("cloudMsg");
-    if(!/.+@.+\..+/.test(email)){ if(msg){ msg.style.display="block"; msg.textContent="Please enter a valid email address."; } return; }
+    const email=emailVal();
+    if(!/.+@.+\..+/.test(email)){ showMsg("Please enter a valid email address."); return; }
     inBtn.textContent="Sending…"; inBtn.disabled=true;
     const r=await cloudSignIn(email);
-    if(msg){ msg.style.display="block"; msg.textContent = r.ok ? "Check your email for the sign-in link ✦ You can close this and tap the link when it arrives." : (r.msg||"Something went wrong — try again."); }
-    inBtn.textContent="Send my sign-in link"; inBtn.disabled=false;
+    showMsg(r.ok ? "Check your email for the sign-in link. On the home screen app, the 6 digit code is more reliable." : (r.msg||"Something went wrong. Try again."));
+    inBtn.textContent="Email me a link instead"; inBtn.disabled=false;
+  });
+  const syncBtn=document.getElementById("cloudSyncBtn");
+  if(syncBtn) syncBtn.addEventListener("click", async ()=>{
+    syncBtn.disabled=true; syncBtn.textContent="Syncing…";
+    await cloudPush();
+    syncBtn.disabled=false; syncBtn.textContent="Sync now";
   });
   const outBtn=document.getElementById("cloudOutBtn");
   if(outBtn) outBtn.addEventListener("click", ()=>{ cloudSignOut(); closeCloudPanel(); });
@@ -1431,12 +1780,13 @@ function restoreFromFile(file){
         for(let i=0;i<keys.length;i++){ try{ await idbPut(keys[i], media[keys[i]]); }catch(_){} }
         const fresh=payload.data; fresh._updatedAt=Date.now(); // newer than cloud so sign-in won't overwrite it
         DATA = fresh; // reassign in memory too, so autosave/boot can't revert to the old data
+        if(typeof gentleHeal==="function") gentleHeal();
         localStorage.setItem(KEY, JSON.stringify(fresh));
         _backupMsg("Everything's back ✦ reloading…");
         setTimeout(()=>{ try{ location.reload(); }catch(_){} }, 1000);
       }catch(e){ _backupMsg("Something went wrong restoring — your current data is untouched."); }
     };
-    const hasStuff = DATA && ( (DATA.pages&&DATA.pages.length) || (DATA.books&&DATA.books.length) || (DATA.journal&&DATA.journal.length) || (DATA.children&&DATA.children.some(c=>(c.notes&&c.notes.length)||(c.moments&&c.moments.length))) );
+    const hasStuff = DATA && ( (DATA.pages&&DATA.pages.length) || (DATA.books&&DATA.books.length) || (DATA.journal&&DATA.journal.length) || (DATA.children&&DATA.children.some(c=>(c.notes&&c.notes.length)||(c.moments&&c.moments.length))) || (DATA.gentleStrength&&DATA.gentleStrength.sessions&&DATA.gentleStrength.sessions.length) );
     if(hasStuff){ if(confirm("This replaces what's in the app on THIS phone with your backup. On a brand-new phone that's exactly right. Continue?")) doRestore(); }
     else doRestore();
   };
@@ -1498,6 +1848,25 @@ DATA.cycle.bleed = DATA.cycle.bleed || {};   // { 'YYYY-MM-DD': true } — days 
 DATA.cycle.days  = DATA.cycle.days  || {};   // { 'YYYY-MM-DD': {symptoms:[], mood:'', note:''} } — optional wellness log
 if(DATA.cycle.cycleLen==null) DATA.cycle.cycleLen = 28;
 if(DATA.cycle.periodLen==null) DATA.cycle.periodLen = 5;
+// Gentle Strength: 12 week neck and back program. Whole object rides along in backups.
+function gentleHeal(){
+  if(!DATA.gentleStrength || typeof DATA.gentleStrength!=="object" || Array.isArray(DATA.gentleStrength)) DATA.gentleStrength = {};
+  const g = DATA.gentleStrength;
+  if(typeof g.accepted!=="boolean") g.accepted = false;
+  if(typeof g.start!=="string") g.start = "";
+  if(typeof g.phaseStart!=="string") g.phaseStart = "";
+  if(g.phase!==1 && g.phase!==2 && g.phase!==3) g.phase = 1;
+  if(!Array.isArray(g.enabled)) g.enabled = [];
+  g.enabled = g.enabled.filter(id => typeof id==="string");
+  if(g.enabled.indexOf("b4")>=0 && g.enabled.indexOf("b5")>=0) g.enabled = g.enabled.filter(id => id!=="b5");
+  if(!Array.isArray(g.sessions)) g.sessions = [];
+  if(g.draft && typeof g.draft!=="object") g.draft = null;
+  if(typeof g.reduced!=="boolean") g.reduced = false;
+  if(typeof g.maintenance!=="boolean") g.maintenance = false;
+  if(typeof g.locked!=="boolean") g.locked = false;
+  return g;
+}
+gentleHeal();
 if (!DATA._migrated1) {                    // fold old journal entries into the one journal
   (DATA.journal||[]).forEach(j=>{ DATA.pages.push({ id:(j.id||(Math.random().toString(36).slice(2,9))), date:j.date, kind:"page", text:(j.prompt?("On: "+j.prompt+"\n\n"):"")+(j.text||""), img:"" }); });
   DATA._migrated1 = true; saveData(DATA);
@@ -1558,6 +1927,7 @@ const NAV = [
   { key:"gallery",     label:"Gallery",       icon:"frame",   color:"#B98BA4", group:"Create & Move" },
   { key:"gym",         label:"My Gym",        icon:"lotus",   color:"#A87E96", group:"" },
   { key:"exercises",   label:"Exercises",     icon:"pulse",   color:"#7E9B7A", group:"" },
+  { key:"gentle",      label:"Gentle Strength", icon:"leaf",  color:"#4F7D62", group:"" },
   { key:"week",        label:"Your Week",     icon:"week",    color:"#C9A15A", group:"Reflect & Plan" },
   { key:"priorities",  label:"What Only I Can Do", icon:"compass", color:"#8E7C93", group:"" },
   { key:"rhythms",     label:"Rhythms",       icon:"blossom", color:"#C98A94", group:"" },
@@ -1587,13 +1957,13 @@ const TABS = [
 const ACCENTS = {
   today:"#C9A15A", hard:"#D98E73", care:"#7E9B7A", reflect:"#C9A15A", more:"#8E7C93",
   recovery:"#8E7C93", emotional:"#C98A94", spiritual:"#C9A15A", physical:"#7E9B7A", intellectual:"#C97B63",
-  gym:"#A87E96", exercises:"#7E9B7A", journal:"#C9A15A", week:"#C9A15A", priorities:"#8E7C93", rhythms:"#C98A94",
+  gym:"#A87E96", exercises:"#7E9B7A", gentle:"#4F7D62", journal:"#C9A15A", week:"#C9A15A", priorities:"#8E7C93", rhythms:"#C98A94",
   yearwoven:"#B98BA4", family:"#D69B7A", mission:"#D9A24E", gallery:"#B98BA4", backup:"#9A8FA2",
   books:"#C97B63", child:"#D69B7A", health:"#5E9B8E", more:"#8E7C93", cycle:"#C98A94", lessons:"#D69B7A"
 };
 const PARENT = {
   recovery:"care", emotional:"care", spiritual:"care", intellectual:"care",
-  physical:"health", gym:"health", exercises:"health", cycle:"health",
+  physical:"health", gym:"health", exercises:"health", gentle:"health", cycle:"health",
   journal:"reflect", week:"reflect", priorities:"reflect", rhythms:"reflect",
   letters:"reflect", yearwoven:"reflect", child:"family", lessons:"family",
   gallery:"more", vent:"more", backup:"more"
@@ -3835,6 +4205,7 @@ function celebrate(msg){
    ============================================================ */
 function render(){
   stopBreathing();
+  if(typeof gsBeforeRender==="function") gsBeforeRender();
   const v = document.getElementById("view");
   let html = "";
   if (current==="today") html = view_today();
@@ -3854,6 +4225,7 @@ function render(){
   else if (current==="child") html = view_child(_childOpen);
   else if (current==="lessons") html = view_lessons();
   else if (current==="health") html = view_health();
+  else if (current==="gentle") html = (typeof view_gentle==="function") ? view_gentle() : "";
   else if (current==="cycle") html = view_cycle();
   else if (current==="week") html = view_week();
   else if (current==="yearwoven") html = view_yearwoven();
@@ -4179,6 +4551,7 @@ function view_health(){
         ${hubCard("physical","Body Care","Gentle daily practices","leaf","#7E9B7A")}
         ${hubCard("exercises","Exercises","25 gentle back & neck moves","pulse","#7E9B7A")}
         ${hubCard("gym","My Gym","Your equipment & workouts","lotus","#A87E96")}
+        ${hubCard("gentle","Gentle Strength","12 quiet weeks for neck and back","leaf","#4F7D62")}
       </div>
     </div>
     ${footer()}
@@ -4891,7 +5264,7 @@ function wire(){
       try {
         const parsed = JSON.parse(r.result);
         if (!confirm("Restore this backup? It will replace what's currently saved on this device.")) return;
-        DATA = parsed; saveData(DATA); go("today");
+        DATA = parsed; gentleHeal(); saveData(DATA); go("today");
         alert("Restored ✓ Everything is back.");
       } catch(err){ alert("That file didn't look like a Lumen backup. Nothing was changed."); }
     };
@@ -5082,6 +5455,8 @@ function wire(){
 
   hydratePhotos();
 
+  if(current==="gentle" && typeof wireGentle==="function") wireGentle();
+
   // Draft safety net — auto-save every text field so nothing typed is ever lost
   wireDrafts();
 }
@@ -5139,9 +5514,14 @@ function flushSave(){
   try{ localStorage.setItem(KEY, JSON.stringify(DATA)); }catch(e){}
   try{ if(_pushT){ clearTimeout(_pushT); _pushT=null; } cloudPush(); }catch(e){}
 }
-document.addEventListener("visibilitychange", function(){ if(document.visibilityState==="hidden") flushSave(); });
+document.addEventListener("visibilitychange", function(){
+  if(document.visibilityState==="hidden") flushSave();
+  else if(document.visibilityState==="visible" && _sbUser && _cloudOk===false) cloudPush();
+});
 window.addEventListener("pagehide", flushSave);
+window.addEventListener("online", function(){ if(_sbUser && _cloudOk===false) cloudPush(); });
 </script>
+<script src="gentle/ui.js"></script>
 <script>fetch("voices.json",{cache:"force-cache"}).then(function(r){return r.json();}).then(function(d){window.AUDIO=d;}).catch(function(){});</script>
 
 </body>

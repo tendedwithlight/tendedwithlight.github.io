@@ -241,24 +241,6 @@
     return {t:"Green. Keep going gently.", b:"Stay at this level. A run of green days is what opens the next phase, and you will confirm it before anything changes."};
   }
 
-  function viewIntro(){
-    const err = gsErr ? `<p class="gs-err" id="gsIntroErr">${esc(gsErr)}</p>` : "";
-    return `${pageHead("Gentle Strength", "Begin where you are.", "A 12 week home program for your neck and back. Slow, supported, and paced by how you feel the next day.", "leaf", "#4F7D62")}
-      ${art("cover", "Gentle Strength", true)}
-      <form id="gsIntroForm" class="card tint gs-stack">
-        <h3>Before you begin</h3>
-        <p class="sub">This is a home program, not a diagnosis and not a substitute for care. Check with your physical therapist or doctor first, especially if pain travels into an arm or leg.</p>
-        <div class="gs-note"><strong>Stay in a small, easy range.</strong><p>Pain above 3 out of 10, a sharp pain, or symptoms that spread are a sign to stop that movement.</p></div>
-        <div class="gs-note"><strong>Your traffic light.</strong><p>Green is 0 to 3. Yellow is 4 to 5. Red is 6 or more, or any numbness, tingling, or spreading pain.</p></div>
-        <div class="gs-note r"><strong>Get urgent help</strong><p>New bladder or bowel trouble, numbness in the groin or saddle area, weakness in both legs, or a sudden severe headache with neck pain. Call emergency services if you need to.</p></div>
-        ${err}
-        <label class="gs-check"><input type="checkbox" id="gsAgree"><span>I have read this safety summary. I will check with my PT or doctor before I start, and I know when to stop.</span></label>
-        <label class="field-label" for="gsStartDate">Start date</label>
-        <input type="date" id="gsStartDate" value="${esc(todayKey())}" required>
-        <button class="btn gs-go" id="gsBegin" type="submit">Begin gently</button>
-      </form>`;
-  }
-
   function viewHome(){
     const g = gs();
     const p = phaseDef();
@@ -603,12 +585,19 @@
 
   function view_gentle(){
     const g = gentleHeal();
+    if(!g.start){
+      g.start = todayKey();
+      if(!g.phaseStart) g.phaseStart = g.start;
+      saveG();
+    } else if(!g.phaseStart){
+      g.phaseStart = g.start;
+      saveG();
+    }
     if(g.draft && g.draft.date !== todayKey()){
       g.draft = null;
       if(gsScreen === "session") gsScreen = "home";
       saveG();
     }
-    if(!g.accepted) return viewIntro();
     if(GENTLE_ERR){
       return `${pageHead("Gentle Strength", "One moment.", "The program could not load. Check your connection and try again.", "leaf", "#4F7D62")}`;
     }
@@ -623,30 +612,6 @@
     return viewHome();
   }
 
-  function gsBegin(){
-    const agree = document.getElementById("gsAgree");
-    const dateEl = document.getElementById("gsStartDate");
-    const date = dateEl && dateEl.value;
-    if(!agree || !agree.checked){
-      gsErr = "Please tick the box once you have read this and checked with your PT or doctor.";
-      render(); return;
-    }
-    if(!/^\d{4}-\d{2}-\d{2}$/.test(date || "")){
-      gsErr = "Choose the day you want to begin.";
-      render(); return;
-    }
-    const g = gs();
-    g.accepted = true;
-    g.start = date;
-    g.phaseStart = date;
-    g.phase = 1;
-    g.maintenance = false;
-    gsErr = "";
-    gsScreen = "home";
-    saveG();
-    try{ celebrate("We'll go gently."); }catch(e){}
-    render();
-  }
   function startPractice(){
     const g = gs();
     if(g.locked || pendingMorning() || sessionOn(todayKey()) || (g.start && g.start > todayKey())) return;
@@ -856,11 +821,6 @@
     }
     if(act === "save-settings"){ saveSettings(); return; }
   }
-  function gsSubmit(e){
-    if(!e.target || e.target.id !== "gsIntroForm") return;
-    e.preventDefault();
-    gsBegin();
-  }
   function gsChange(e){
     if(typeof current === "undefined" || current !== "gentle") return;
     if(e.target && e.target.id === "gsMorningRed"){ gsMorningRed = !!e.target.checked; }
@@ -874,7 +834,6 @@
   function gsBeforeRender(){ pauseTimer(); }
 
   document.addEventListener("click", gsClick);
-  document.addEventListener("submit", gsSubmit);
   document.addEventListener("change", gsChange);
   document.addEventListener("visibilitychange", function(){ if(document.hidden) pauseTimer(); });
 

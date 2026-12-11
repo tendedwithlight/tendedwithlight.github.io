@@ -222,6 +222,53 @@
     paintTimer();
   }
   function saveG(){ saveData(DATA); }
+  const GS_SI = {b4:1,b6:1,b7:1,b8:1,b9:1,b10:1,b11:1,b12:1,b15:1,b17:1,b18:1};
+  function cautionFor(m){
+    if(!m) return "";
+    if(m.area === "neck") return "Keep it small and slow. No pushing into pain or tingling down the arm.";
+    if(m.area === "hips" || GS_SI[m.id]) return "Keep the pelvis level and the range small. Stop if the SI joint pinches.";
+    return "";
+  }
+  function cautionNote(m){
+    const t = cautionFor(m);
+    return t ? `<div class="gs-note"><p>${esc(t)}</p></div>` : "";
+  }
+  function todayPain(){
+    const ci = (DATA.checkins && DATA.checkins[todayKey()]) || {};
+    if(ci.comfort != null && ci.comfort !== "") return 10 - Number(ci.comfort);
+    const s = sessionOn(todayKey());
+    if(s && typeof s.pain === "number") return s.pain;
+    return null;
+  }
+  function reliefWindow(){
+    const today = todayKey();
+    let best = null;
+    (gs().treatments || []).forEach(t => {
+      if(!t || !t.date) return;
+      const span = t.type === "rfa" ? 12 : t.type === "injection" ? 6 : 0;
+      if(!span) return;
+      const day = daysBetween(t.date, today);
+      if(day < 0 || day >= span * 7) return;
+      const remain = span * 7 - day;
+      if(!best || remain > best.remain) best = { week: Math.floor(day / 7) + 1, span: span, remain: remain, type: t.type };
+    });
+    return best;
+  }
+  function reliefCard(){
+    const w = reliefWindow();
+    if(!w) return "";
+    const g = gs();
+    const high = todayPain() != null && todayPain() >= 7;
+    const blocked = g.locked || pendingMorning() || sessionOn(todayKey()) || (g.start && g.start > todayKey());
+    const line = high
+      ? "Pain is high today. The shortest routine is enough."
+      : "This is the best time to build strength. Keep showing up, even for a short session.";
+    return `<div class="card tint" id="gsRelief">
+      <div class="eyebrow">Relief window, week ${w.week}</div>
+      <p class="sub" style="margin:6px 0 0">${line}</p>
+      ${high && !blocked ? `<button type="button" class="btn gs-go" id="gsStartShort" data-gs="start-short">Start a short session</button>` : ""}
+    </div>`;
+  }
   function nav(){
     if(gsScreen === "session") return "";
     const tabs = [["home","Today"],["library","Library"],["history","History"],["info","Info"],["settings","Settings"]];
@@ -277,6 +324,8 @@
       ${nav()}
       <div id="gsHome">
         ${adv ? `<div class="gs-note ${gsAdvice==="red"?"r":gsAdvice==="yellow"?"y":""}" id="gsAdvice"><strong>${esc(adv.t)}</strong><p>${esc(adv.b)}</p></div>` : ""}
+        ${reliefCard()}
+        <button type="button" class="gs-row" data-gs="nav" data-arg="spine" id="gsSpineLink"><span><b>My spine</b><small>Your notes, questions, and treatment log</small></span></button>
         <div class="card tint gs-hero">
           <div>
             <div class="eyebrow">${g.maintenance ? "Maintenance" : ("Phase " + g.phase + " · Week " + w + " of 12")}</div>
@@ -346,6 +395,7 @@
       <h2 class="gs-title" id="gsMoveName">${esc(short(m))}</h2>
       <p class="sub">${esc(m.purpose || "")}</p>
       ${art(m.id, short(m), true)}
+      ${cautionNote(m)}
       ${m.only_if ? `<div class="gs-note y"><strong>Only if your PT agrees.</strong><p>${esc(m.only_if)}</p></div>` : ""}
       <div class="card tint">
         <h3>Get comfortable</h3>
@@ -451,6 +501,7 @@
         <div class="eyebrow">${esc(m.area)} · phase ${m.phase}</div>
         <h2 class="gs-title">${esc(short(m))}</h2>
         ${art(m.id, short(m), true)}
+        ${cautionNote(m)}
         ${m.only_if ? `<div class="gs-note y"><strong>Only if your PT agrees.</strong><p>${esc(m.only_if)}</p></div>` : ""}
         <div class="card tint gs-stack">
           <p>${esc(m.purpose||"")}</p>
@@ -480,7 +531,9 @@
       const key = month + "-" + String(d).padStart(2,"0");
       const s = sessionOn(key);
       const col = s ? finalColor(s) : "";
-      cells += `<span class="gs-day ${col}${key===todayKey()?" today":""}" title="${s ? ("Pain "+s.pain) : "No practice"}">${d}</span>`;
+      const tx = (gs().treatments || []).find(t => t && t.date === key);
+      const txTitle = tx ? (txLabel(tx.type) + (tx.locations && tx.locations.length ? ", " + tx.locations.map(locLabel).join(", ") : "")) : "";
+      cells += `<span class="gs-day ${col}${key===todayKey()?" today":""}" title="${s ? ("Pain "+s.pain) : "No practice"}${txTitle ? ". " + txTitle : ""}">${d}${tx ? `<i class="gs-txdot"></i>` : ""}</span>`;
     }
     const greens = list.filter(s => finalColor(s)==="green").length;
     const avg = list.length ? (list.reduce((a,s)=>a+s.pain,0) / list.length).toFixed(1) : "·";
@@ -504,6 +557,7 @@
           <h3>Pain over time</h3>
           <p class="sub">The highest pain you logged at the end of each practice.</p>
           ${chart(list.slice(0, 30).reverse())}
+          ${(gs().treatments || []).length ? `<p class="sub">${(gs().treatments || []).slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")).slice(0,6).map(t => esc(fmt(t.date)) + " · " + esc(txLabel(t.type)) + (t.painBefore!=null ? " · pain before " + t.painBefore : "")).join("<br>")}</p>` : ""}
         </div>
         <div class="card tint">
           <h3>Recent practices</h3>
@@ -515,7 +569,9 @@
     if(!list.length) return `<p class="empty">Your trend starts after the first check-in.</p>`;
     const x = i => list.length===1 ? 160 : 36 + i/(list.length-1)*250;
     const y = p => 150 - p*12;
-    const dots = list.map((s,i) => `<circle cx="${x(i)}" cy="${y(s.pain)}" r="4" fill="${s.color==="red"?"#A35340":s.color==="yellow"?"#846019":"#4F7D62"}"><title>${esc(fmt(s.date))}: ${s.pain}/10</title></circle>`).join("");
+    const txDates = {};
+    (gs().treatments || []).forEach(t => { if(t && t.date) txDates[t.date] = t; });
+    const dots = list.map((s,i) => `<circle cx="${x(i)}" cy="${y(s.pain)}" r="${txDates[s.date]?6:4}" fill="${s.color==="red"?"#A35340":s.color==="yellow"?"#846019":"#4F7D62"}" ${txDates[s.date]?'stroke="#244433" stroke-width="2"':""}><title>${esc(fmt(s.date))}: ${s.pain}/10${txDates[s.date]?" · "+txLabel(txDates[s.date].type):""}</title></circle>`).join("");
     const line = list.map((s,i) => x(i)+","+y(s.pain)).join(" ");
     return `<svg class="gs-chart" viewBox="0 0 320 180" role="img" aria-label="Pain trend">
       <rect x="36" y="${y(3)}" width="250" height="36" fill="#E7F0E4" rx="4"></rect>
@@ -535,6 +591,7 @@
     return `${pageHead("Safety", "Move with care.", "You never have to push through pain to make progress.", "leaf", "#4F7D62")}
       ${nav()}
       <div id="gsInfo">
+        <button type="button" class="btn gs-go" data-gs="nav" data-arg="spine" id="gsInfoSpine">My spine</button>
         <div class="gs-note r" id="gsUrgent"><strong>Urgent signs. Get help now.</strong>
           <p>Seek emergency care for new bladder or bowel trouble, trouble starting to urinate with back pain, numbness in the groin or saddle area, numbness or weakness in both legs, or a sudden severe headache with neck pain, vision change, slurred speech, or sudden weakness.</p>
         </div>
@@ -583,6 +640,84 @@
       </div>${footer()}`;
   }
 
+  function txLabel(type){
+    if(type === "rfa") return "RFA";
+    if(type === "injection") return "Injection";
+    return "Other";
+  }
+  function locLabel(id){
+    if(id === "neck") return "Neck";
+    if(id === "back") return "Lower back";
+    if(id === "si") return "SI joint";
+    return id;
+  }
+  let gsTxType = "injection";
+  let gsTxLocs = [];
+  let gsTxEdit = "";
+  let gsTxDate = "";
+  let gsTxPain = "";
+  let gsTxNote = "";
+  let spineTimer = null;
+  function stashTx(){
+    const date = document.querySelector("[data-tx='date']");
+    const pain = document.querySelector("[data-tx='pain']");
+    const note = document.querySelector("[data-tx='note']");
+    if(date) gsTxDate = date.value;
+    if(pain) gsTxPain = pain.value;
+    if(note) gsTxNote = note.value;
+  }
+  function viewSpine(){
+    const g = gs();
+    const s = g.spine;
+    const locs = [["neck","Neck"],["back","Lower back"],["si","SI joint"]];
+    const types = [["injection","Injection"],["rfa","RFA"],["other","Other"]];
+    const questions = (s.questions || []).map(q => `<div class="gs-spread"><label class="gs-check" data-gs="q-toggle" data-arg="${esc(q.id)}"><input type="checkbox" ${q.done?"checked":""}><span>${esc(q.text)}</span></label><button type="button" class="btn ghost tiny gs-tap" data-gs="q-del" data-arg="${esc(q.id)}" aria-label="Remove question">Remove</button></div>`).join("");
+    const rows = (g.treatments || []).slice().sort((a,b)=>(b.date||"").localeCompare(a.date||"")).map(t => {
+      const follow = t.follow || {};
+      const slots = [["w1","About 1 week"],["w2","About 2 weeks"],["w4","About 4 weeks"]].map(([k,label]) => {
+        const val = follow[k] && follow[k].pain != null ? follow[k].pain : "";
+        return `<label class="sub">${label}<input type="number" min="0" max="10" step="1" data-follow="${esc(t.id)}:${k}" value="${esc(String(val))}" placeholder="Pain 0 to 10"></label>`;
+      }).join("");
+      return `<div class="card" id="tx-${esc(t.id)}" style="padding:12px">
+        <div class="gs-spread"><strong>${esc(fmt(t.date))} · ${esc(txLabel(t.type))}</strong><button type="button" class="btn ghost tiny gs-tap" data-gs="tx-del" data-arg="${esc(t.id)}">Delete</button></div>
+        <p class="sub">${(t.locations||[]).map(locLabel).map(esc).join(", ") || "No location"}${t.painBefore!=null ? " · pain before " + t.painBefore : ""}</p>
+        ${t.note ? `<p>${esc(t.note)}</p>` : ""}
+        <button type="button" class="btn ghost tiny gs-tap" data-gs="tx-edit" data-arg="${esc(t.id)}">Edit</button>
+        <div class="gs-stack" style="margin-top:8px">${slots}</div>
+      </div>`;
+    }).join("");
+    const sections = [
+      ["conditions","Conditions"],
+      ["hard","What makes it hard right now"],
+      ["options","Treatment options"],
+      ["goal","Long-term goal"]
+    ];
+    return `${pageHead("My spine", "Care notes", "A place for what your doctor said, and for the questions you want to ask next.", "leaf", "#4F7D62")}
+      ${nav()}
+      <div id="gsSpine">
+        ${sections.map(([key,label]) => `<div class="card tint gs-spine"><h3>${label}</h3><textarea data-spine="${key}">${esc(s[key] || "")}</textarea></div>`).join("")}
+        <div class="card tint" id="gsQuestions">
+          <h3>Questions for my doctor</h3>
+          ${questions || `<p class="sub">Nothing here yet.</p>`}
+          <div class="gs-spread" style="margin-top:8px">
+            <input type="text" data-spine-q placeholder="Add a question" />
+            <button type="button" class="btn tiny gs-tap" data-gs="q-add">Add</button>
+          </div>
+        </div>
+        <div class="card tint" id="gsTxForm">
+          <h3>${gsTxEdit ? "Edit treatment" : "Treatment log"}</h3>
+          <label class="sub">Date<input type="date" data-tx="date" value="${esc(gsTxDate || todayKey())}"></label>
+          <div class="gs-choices" style="margin-top:8px">${types.map(([id,label]) => `<button type="button" class="gs-choice ${gsTxType===id?"on":""}" data-gs="tx-type" data-arg="${id}">${label}</button>`).join("")}</div>
+          <div class="gs-choices">${locs.map(([id,label]) => `<button type="button" class="gs-choice ${gsTxLocs.indexOf(id)>=0?"on":""}" data-gs="tx-loc" data-arg="${id}" aria-pressed="${gsTxLocs.indexOf(id)>=0}">${label}</button>`).join("")}</div>
+          <label class="sub">Pain before, 0 to 10<input type="number" min="0" max="10" step="1" data-tx="pain" value="${esc(gsTxPain)}"></label>
+          <label class="sub">Note, optional<textarea data-tx="note">${esc(gsTxNote)}</textarea></label>
+          <button type="button" class="btn gs-go" id="gsTxSave" data-gs="tx-save">${gsTxEdit ? "Save changes" : "Add treatment"}</button>
+          ${gsTxEdit ? `<button type="button" class="btn ghost gs-go" data-gs="tx-cancel">Cancel</button>` : ""}
+        </div>
+        <div id="gsTxList" class="gs-stack">${rows || `<p class="empty">No treatments yet.</p>`}</div>
+      </div>${footer()}`;
+  }
+
   function view_gentle(){
     const g = gentleHeal();
     if(!g.start){
@@ -609,10 +744,11 @@
     if(gsScreen === "history") return viewHistory();
     if(gsScreen === "info") return viewInfo();
     if(gsScreen === "settings") return viewSettings();
+    if(gsScreen === "spine") return viewSpine();
     return viewHome();
   }
 
-  function startPractice(){
+  function startPractice(short){
     const g = gs();
     if(g.locked || pendingMorning() || sessionOn(todayKey()) || (g.start && g.start > todayKey())) return;
     if(g.draft && g.draft.date === todayKey()){
@@ -627,7 +763,8 @@
       return;
     }
     const r = routine();
-    g.draft = {date: todayKey(), phase: g.phase, tag: r.tag, ids: r.ids, index: 0, done: [], skipped: [], red: false};
+    const ids = short ? r.ids.slice(0, Math.min(3, r.ids.length)) : r.ids;
+    g.draft = {date: todayKey(), phase: g.phase, tag: short ? "Short session" : r.tag, ids: ids, index: 0, done: [], skipped: [], red: false};
     gsScore = null;
     gsSymptoms = false;
     gsSkipOpen = false;
@@ -755,7 +892,8 @@
       render();
       return;
     }
-    if(act === "start"){ startPractice(); return; }
+    if(act === "start"){ startPractice(false); return; }
+    if(act === "start-short"){ startPractice(true); return; }
     if(act === "pause"){
       pauseTimer();
       gsScreen = "home";
@@ -820,6 +958,66 @@
       return;
     }
     if(act === "save-settings"){ saveSettings(); return; }
+    if(act === "q-add"){
+      const input = document.querySelector("[data-spine-q]");
+      const text = input && input.value.trim();
+      if(!text) return;
+      gs().spine.questions.push({ id: uid(), text: text, done: false });
+      saveG(); render(); return;
+    }
+    if(act === "q-toggle"){
+      const q = (gs().spine.questions || []).find(x => x.id === arg);
+      if(q){ q.done = !q.done; saveG(); render(); }
+      return;
+    }
+    if(act === "q-del"){
+      gs().spine.questions = (gs().spine.questions || []).filter(x => x.id !== arg);
+      saveG(); render(); return;
+    }
+    if(act === "tx-type"){ stashTx(); gsTxType = arg; render(); return; }
+    if(act === "tx-loc"){
+      stashTx();
+      const i = gsTxLocs.indexOf(arg);
+      if(i >= 0) gsTxLocs.splice(i, 1); else gsTxLocs.push(arg);
+      render(); return;
+    }
+    if(act === "tx-edit"){
+      const t = (gs().treatments || []).find(x => x.id === arg);
+      if(!t) return;
+      gsTxEdit = t.id;
+      gsTxType = t.type || "other";
+      gsTxLocs = (t.locations || []).slice();
+      gsTxDate = t.date || todayKey();
+      gsTxPain = t.painBefore == null ? "" : String(t.painBefore);
+      gsTxNote = t.note || "";
+      render(); return;
+    }
+    if(act === "tx-cancel"){
+      gsTxEdit = ""; gsTxType = "injection"; gsTxLocs = []; gsTxDate = ""; gsTxPain = ""; gsTxNote = "";
+      render(); return;
+    }
+    if(act === "tx-del"){
+      gs().treatments = (gs().treatments || []).filter(x => x.id !== arg);
+      if(gsTxEdit === arg){ gsTxEdit = ""; gsTxNote = ""; gsTxPain = ""; }
+      saveG(); render(); return;
+    }
+    if(act === "tx-save"){
+      stashTx();
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(gsTxDate || "")) return;
+      if(!/^\d+$/.test(String(gsTxPain)) || Number(gsTxPain) > 10) return;
+      const pain = Number(gsTxPain);
+      const g = gs();
+      const row = { date: gsTxDate, type: gsTxType || "other", locations: gsTxLocs.slice(), painBefore: pain, note: gsTxNote || "" };
+      if(gsTxEdit){
+        const t = (g.treatments || []).find(x => x.id === gsTxEdit);
+        if(t){ t.date = row.date; t.type = row.type; t.locations = row.locations; t.painBefore = row.painBefore; t.note = row.note; }
+      } else {
+        g.treatments = g.treatments || [];
+        g.treatments.push(Object.assign({ id: uid(), follow: {} }, row));
+      }
+      gsTxEdit = ""; gsTxType = "injection"; gsTxLocs = []; gsTxDate = ""; gsTxPain = ""; gsTxNote = "";
+      saveG(); render(); return;
+    }
   }
   function gsChange(e){
     if(typeof current === "undefined" || current !== "gentle") return;
@@ -828,6 +1026,29 @@
       gsSymptoms = !!e.target.checked || !!(gs().draft && gs().draft.red);
       render();
     }
+    if(e.target && e.target.dataset && e.target.dataset.follow){
+      const bits = e.target.dataset.follow.split(":");
+      const t = (gs().treatments || []).find(x => x.id === bits[0]);
+      const n = Number(e.target.value);
+      if(!t || !(n >= 0 && n <= 10)) return;
+      t.follow = t.follow || {};
+      t.follow[bits[1]] = { pain: n, at: Date.now() };
+      saveG();
+    }
+    if(e.target && e.target.dataset && e.target.dataset.spine){
+      gs().spine[e.target.dataset.spine] = e.target.value;
+      saveG();
+    }
+  }
+  function gsSpineInput(e){
+    const el = e.target;
+    if(!el || !el.dataset || !el.dataset.spine) return;
+    if(typeof current === "undefined" || current !== "gentle") return;
+    clearTimeout(spineTimer);
+    spineTimer = setTimeout(function(){
+      gs().spine[el.dataset.spine] = el.value;
+      saveG();
+    }, 300);
   }
 
   function wireGentle(){ paintTimer(); }
@@ -835,6 +1056,7 @@
 
   document.addEventListener("click", gsClick);
   document.addEventListener("change", gsChange);
+  document.addEventListener("input", gsSpineInput);
   document.addEventListener("visibilitychange", function(){ if(document.hidden) pauseTimer(); });
 
   window.view_gentle = view_gentle;

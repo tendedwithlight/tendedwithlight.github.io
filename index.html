@@ -844,6 +844,9 @@
   .gs-row-art .gs-type { position:absolute; inset:0; min-height:0; padding:6px; border-radius:12px; }
   .gs-row-art .gs-type span { font-size:11px; line-height:1.15; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
   .gs-row-art .gs-art img { border-radius:12px; object-fit:contain; object-position:center center; background:#f6f1e7; }
+  .gs-spine textarea, textarea[data-tx="note"] { min-height:88px; margin-top:6px; }
+  .gs-day { position:relative; }
+  .gs-txdot { position:absolute; bottom:3px; left:50%; width:5px; height:5px; margin-left:-2px; border-radius:50%; background:#4F7D62; }
   .gs-tap { min-height:44px; min-width:44px; }
   .gs-bar { height:8px; background:#E7E1D8; border-radius:8px; overflow:hidden; margin:8px 0 14px; }
   .gs-bar span { display:block; height:100%; background:#4F7D62; }
@@ -1487,6 +1490,11 @@ function mergeCloud(cloud, local){
     } else if(cv !== undefined) out[k] = cv;
     else { out[k] = lv; kept = true; }
   });
+  if(out.gentleStrength && l.gentleStrength && typeof out.gentleStrength==="object" && typeof l.gentleStrength==="object"){
+    const cg = out.gentleStrength, lg = l.gentleStrength;
+    if((cg.spine==null || valueEmpty(cg.spine)) && lg.spine && !valueEmpty(lg.spine)){ cg.spine = lg.spine; kept = true; }
+    if(!Array.isArray(cg.treatments) && Array.isArray(lg.treatments)){ cg.treatments = lg.treatments; kept = true; }
+  }
   out._updatedAt = kept ? Date.now() : (+c._updatedAt || Date.now());
   return { data: out, kept: kept };
 }
@@ -1868,6 +1876,20 @@ function gentleHeal(){
   if(typeof g.reduced!=="boolean") g.reduced = false;
   if(typeof g.maintenance!=="boolean") g.maintenance = false;
   if(typeof g.locked!=="boolean") g.locked = false;
+  const spinePrefill = {
+    conditions: "Two bulging discs, one in my neck and one in my lower back. My neck is worse. Arthritis in my neck and lower back, worse in my neck. SI joint problems where my pelvis meets my lower spine. I need a stronger core and stronger muscles around my spine for stability.",
+    hard: "Pain radiates up from my lower back and down from my neck. On bad days the pain makes the exercises very hard to do.",
+    options: "1) Injections, to calm the pain for a while so I can build strength in my core and the muscles around my spine. The hope is that I am stronger and more stable by the time they wear off. 2) Radiofrequency ablation (RFA), which uses heat to quiet the nerves that carry pain signals, at 3 points. It can be uncomfortable, but relief can last longer. It is not permanent, because the nerves can grow back, sometimes within a year.",
+    goal: "Strengthen my core and the muscles that support my neck, spine, lower back and pelvis, so there is less stress on my joints and less pain overall. For now the priority is managing pain so I can do PT, exercise and strength training consistently."
+  };
+  let added = false;
+  if(!g.spine || typeof g.spine!=="object" || Array.isArray(g.spine)){ g.spine = {}; added = true; }
+  ["conditions","hard","options","goal"].forEach(function(k){
+    if(typeof g.spine[k]!=="string"){ g.spine[k] = spinePrefill[k]; added = true; }
+  });
+  if(!Array.isArray(g.spine.questions)){ g.spine.questions = []; added = true; }
+  if(!Array.isArray(g.treatments)){ g.treatments = []; added = true; }
+  if(added) saveData(DATA);
   return g;
 }
 gentleHeal();
